@@ -1,5 +1,3 @@
-# Getting started with Pizzly
-
 This tutorial is intended for those interested in consuming OAuth based APIs, such as engineers and web developers, and how Pizzly makes it faster to integrate with a pre-configured list of APIs. 
 
 
