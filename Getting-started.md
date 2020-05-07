@@ -38,13 +38,18 @@ cd pizzly
 yarn install
 ```
 
-4. Start the local server:
+4. Prepare the project:
 
 ```bash
-yarn build && yarn start
+yarn prepare
 ```
 
-5. View app in your browser by opening:
+5. Start the local server:
+```bash
+yarn start
+```
+
+6. View app in your browser by opening:
 
 ```
 http://localhost:8080/
