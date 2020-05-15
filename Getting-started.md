@@ -200,5 +200,5 @@ There are two main benefit from using Pizzly as a proxy:
 * [Use Pizzly on a JAM stack](TODO)
 * [Install Pizzly on the cloud](TODO)
 * [Secure your instance](/Bearer/Pizzly/wiki/Secure-your-instance)
-* [Learn more about Pizzly's API](TODO)
+* [Learn more about Pizzly's API](/Bearer/Pizzly/wiki/Reference-:-API)
 
