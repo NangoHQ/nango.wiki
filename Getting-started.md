@@ -104,7 +104,7 @@ curl "http://localhost:8080/api/github/authentications/REPLACE-WITH-YOUR-AUTH-ID
   "id":"9170f2c0-8957-11ea-ad33-0bc14197b007",
   "object":"authentication",
   "auth_id":"9170f2c0-8957-11ea-ad33-0bc14197b007",
-  "user_attributes":{
+  "payload":{
     "connectParams":{},
     "serviceName":"github",
     "userId":"9170f2c0-8957-11ea-ad33-0bc14197b007",
@@ -138,7 +138,7 @@ const authId = 'REPLACE-WITH-YOUR-AUTH-ID'
 axios
   .get(PIZZLY_INSTANCE + '/api/github/authentications/' + authId)
   .then(({ data }) => {
-    const { accessToken } = data.user_attributes
+    const { accessToken } = data.payload
 
     // 2. Fetch authenticated user's profile on GitHub
     return axios
