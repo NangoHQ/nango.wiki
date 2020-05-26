@@ -168,10 +168,10 @@ const authId = 'REPLACE-WITH-YOUR-AUTH-ID'
 
 axios
   .get(PIZZLY_INSTANCE + '/proxy/github' + '/user', {
-  	headers: { "Pizzly-Auth-Id": authId }
-	})
-	.then(({data}) => console.log(data))
-	.catch(console.error)
+    headers: { "Pizzly-Auth-Id": authId }
+  })
+  .then(({data}) => console.log(data))
+  .catch(console.error)
 ```
 
 From your application's point of view, this second snippet does only one (1) request, directly to the Pizzly instance. Behind the scene, here's what's happening:
