@@ -185,7 +185,7 @@ From your application's point of view, this second snippet does only one (1) req
 There are two main benefit from using Pizzly as a proxy:
 
 - In case needed, Pizzly will automatically refresh the token before requesting the third-party API.
-- Use can use the Pizzly's JS client to query APIs right from your frontend
+- You can use the [Pizzly's JS](TODO) client to query APIs right from your frontend
 
 
 
