@@ -168,7 +168,7 @@ const authId = 'REPLACE-WITH-YOUR-AUTH-ID'
 
 axios
   .get(PIZZLY_INSTANCE + '/proxy/github' + '/user', {
-  	headers: { "Pizzly-Auth-Id": "" }
+  	headers: { "Pizzly-Auth-Id": authId }
 	})
 	.then(({data}) => console.log(data))
 	.catch(console.error)
