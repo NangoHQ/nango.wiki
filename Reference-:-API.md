@@ -5,6 +5,7 @@ Summary:
 * [Usage](#usage)
 * [Authentication](#authentication)
 * [Endpoints](#endpoints)
+  * [Integrations](#working-with-integrations)
   * [Configurations](#working-with-configurations)
   * [Authentications](#working-with-authentications)
 
