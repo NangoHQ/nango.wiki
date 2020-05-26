@@ -45,7 +45,7 @@ A common use case of the Pizzly's API is to save an integration's configuration 
 
 ## API Reference
 
-### Working with integration
+### Working with integrations
 
 #### Retrieve an integration's details
 
