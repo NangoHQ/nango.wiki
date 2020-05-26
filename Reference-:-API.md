@@ -1,5 +1,13 @@
 Pizzly comes with an API, which lets you work with your integrations, their configurations and the authentications made.
 
+Summary:
+
+* [Usage](#usage)
+* [Authentication](#authentication)
+* [Endpoints](#endpoints)
+ * [Configurations](#working-with-configurations)
+ * [Authentications](#working-with-authentications)
+
 ## Usage
 
 The API is REST-inspired, meaning that you query it with HTTP methods where `GET` = retrieve, `PUT` = save, `POST` = update and `DELETE` = delete. The API accepts and returns JSON objects.
