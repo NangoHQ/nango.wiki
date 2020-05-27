@@ -83,7 +83,7 @@ http://localhost:8080/dashboard/github
 http://localhost:8080/dashboard/github/authentications/connect
 ```
 
-*Tip: when you want to connect your users to an API, you don't need to repeat all these steps. Only the latest one (#7) is required. To learn more on how to connect users on your application, read the [Pizzly's connect guide](https://github.com/Bearer/Pizzly/wiki/TODO).*
+*Tip: when you want to connect your users to an API, you don't need to repeat all these steps. Only the latest one is required. To learn more on how to connect users on your application, read the [Pizzly's connect guide](https://github.com/Bearer/Pizzly/wiki/TODO).*
 
 
 
