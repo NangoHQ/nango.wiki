@@ -38,12 +38,18 @@ cd pizzly
 yarn install
 ```
 
-4. Start the local server:
+4. Setup the database
+
+```bash
+yarn db:setup
+```
+
+5. Start the local server:
 ```bash
 yarn start
 ```
 
-5. View app in your browser by opening:
+6. View app in your browser by opening:
 
 ```
 http://localhost:8080/
