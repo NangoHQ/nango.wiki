@@ -128,7 +128,7 @@ curl http://localhost:8080/api/github/authentications/REPLACE-WITH-YOUR-AUTH-ID
 
 The example below uses Node.js, as it's the main language of Pizzly, but the concept is applicable to any programming language.
 
-```javascript
+<!--```javascript
 const axios = require('axios')
 
 const PIZZLY_INSTANCE = 'http://localhost:8080'
@@ -155,7 +155,7 @@ This snippet does two requests:
 
 1. First, it fetch the OAuth payload from Pizzly to retrieve the `accessToken`;
 2. Then, it makes an authenticated request to GitHub using that `accessToken`.
-
+-->
 
 
 To reduce the number of requests, your Pizzly instance can work as a proxy. Here's an example (in Node.js again):
@@ -174,7 +174,7 @@ axios
   .catch(console.error)
 ```
 
-From your application's point of view, this second snippet does only one (1) request, directly to the Pizzly instance. Behind the scene, here's what's happening:
+From your application's point of view, this snippet does one request directly to the Pizzly instance. Behind the scene, here's what's happening:
 
 1. Pizzly receives the request and queries the database to retrieve the user's `accessToken`.
 2. It uses the `accessToken` to make an authenticated request to the GitHub API.
