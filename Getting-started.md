@@ -94,7 +94,7 @@ While you connected yourself to GitHub, Pizzly has created an `authId`. It's a r
 2. Retrieve the OAuth payload with the following command:
 
 ```bash
-curl "http://localhost:8080/api/github/authentications/REPLACE-WITH-YOUR-AUTH-ID"
+curl http://localhost:8080/api/github/authentications/REPLACE-WITH-YOUR-AUTH-ID
 ```
 
 3. The response should look something similar to:
