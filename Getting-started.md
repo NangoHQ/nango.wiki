@@ -74,7 +74,7 @@ http://localhost:8080/dashboard/github
 5. Open the following page in your browser and click on "Connect to GitHub":
 
 ```
-http://localhost:8080/dashboard/github/connect
+http://localhost:8080/dashboard/github/authentications/connect
 ```
 
 *Tip: when you want to connect your users to an API, you don't need to repeat all these steps. Only the latest one (#7) is required. To learn more on how to connect users on your application, read the [Pizzly's connect guide](https://github.com/Bearer/Pizzly/wiki/TODO).*
