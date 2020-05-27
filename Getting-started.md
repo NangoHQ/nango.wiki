@@ -155,11 +155,10 @@ This snippet does two requests:
 
 1. First, it fetch the OAuth payload from Pizzly to retrieve the `accessToken`;
 2. Then, it makes an authenticated request to GitHub using that `accessToken`.
--->
 
 
 To reduce the number of requests, your Pizzly instance can work as a proxy. Here's an example (in Node.js again):
-
+-->
 ```javascript
 const axios = require('axios')
 
