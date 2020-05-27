@@ -4,7 +4,7 @@ Summary:
 
 * [Usage](#usage)
 * [Authentication](#authentication)
-* [Endpoints](#endpoints)
+* [Endpoints](#api-reference)
   * [Integrations](#working-with-integrations)
   * [Configurations](#working-with-configurations)
   * [Authentications](#working-with-authentications)
@@ -52,7 +52,7 @@ A common use case of the Pizzly's API is to save an integration's configuration 
 ```bash
 curl -X GET /api/github
 
-# Should return something like:
+# Returns:
 #
 # {
 #   "id": "github",
@@ -71,7 +71,7 @@ curl -X POST /api/github/configurations \
 -H "Content-Type: application/json" \
 -d '{"credentials": { "clientId": "...", "clientSecret": "..." }}'
 
-# Should return something like:
+# Returns:
 #
 # {
 #   "message": "Configuration registered",
@@ -89,7 +89,7 @@ curl -X POST /api/github/configurations \
 ```bash
 curl -X GET /api/github/configurations/72184458-7751-41fe-8dcc-0251ab2cc578
 
-# Should return something like:
+# Returns:
 #
 # {
 #   "id": "....",
@@ -118,7 +118,7 @@ curl -X PUT /api/github/configurations/72184458-7751-41fe-8dcc-0251ab2cc578 \
 ```bash
 curl -X DELETE /api/github/configurations/72184458-7751-41fe-8dcc-0251ab2cc578 \
 
-# Should return something like:
+# Returns:
 #
 # { "message": "Configuration removed" }
 #
@@ -131,7 +131,7 @@ curl -X DELETE /api/github/configurations/72184458-7751-41fe-8dcc-0251ab2cc578 \
 ```bash
 curl -X GET /api/github/authentications/
 
-# Should return something like:
+# Returns:
 #
 # {
 #   "id": "....",
@@ -146,7 +146,7 @@ curl -X GET /api/github/authentications/
 ```bash
 curl -X DELETE /api/github/authentications/
 
-# Should return something like:
+# Returns:
 #
 # { "message": "Authentication removed" }
 #
