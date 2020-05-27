@@ -1,6 +1,23 @@
-## Migration guide
+For the developers previously using [Bearer.sh](https://www.bearer.sh), this guide explains how to migrate to Pizzly as smoothly as possible.
 
-For the developers previously using `@bearer/js`, find below a comparison with Pizzly:
+## New callback URL
+
+Bearer proposed a unique callback URL to handle OAuth dance for you:
+
+```
+https://int.bearer.sh/v2/auth/callback
+```
+
+With Pizzly, as it's a self-hosted solution, the callback URL will change based on where the Pizzly's instance is running. 
+
+For development purpose, the new callback URL is now:
+```
+http://localhost:8080/auth/callback
+```
+On production, the callback URL is automatically determinated based on the request's hostname. To confirm you are using the right callback URL, try to connect to an API from the dashboard. You can also force the callback URL to use by editing the `.envrc` file and setting the environment variable `export AUTH_CALLBACK_URL="..."`
+
+## New JS library
+If you were using `@bearer/js`, find below a comparison with Pizzly:
 
 | Topic                       | @bearer/js                                                      | Pizzly                                                                   |
 | --------------------------- | --------------------------------------------------------------- | ------------------------------------------------------------------------ |
