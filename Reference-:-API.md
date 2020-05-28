@@ -38,7 +38,7 @@ const url = 'http://locahost:8080/api/'
 const secretKey = 'secure-secret-key'
 const authentication = 'Basic ' + Buffer.from(secretKey + ':').toString('base64')
 
-fetch(url, { headers: { authentication } })
+fetch(url, { headers: { "Authorization": authentication } })
 ```
 
 A common use case of the Pizzly's API is to save an integration's configuration on-the-fly.
