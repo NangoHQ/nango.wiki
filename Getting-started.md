@@ -165,18 +165,9 @@ This snippet does two requests:
 
 To reduce the number of requests, your Pizzly instance can work as a proxy. Here's an example (in Node.js again):
 -->
-```javascript
-const axios = require('axios')
-
-const PIZZLY_INSTANCE = 'http://localhost:8080'
-const authId = 'REPLACE-WITH-YOUR-AUTH-ID'
-
-axios
-  .get(PIZZLY_INSTANCE + '/proxy/github' + '/user', {
-    headers: { "Pizzly-Auth-Id": authId }
-  })
-  .then(({data}) => console.log(data))
-  .catch(console.error)
+```bash
+curl -X GET http://localhost:8080/proxy/github/user \
+ -H "Pizzly-Auth-Id: 0c6ced70-a029-11ea-90f3-ddcda33824a1"
 ```
 
 From your application's point of view, this snippet does one request directly to the Pizzly instance. Behind the scene, here's what's happening:
