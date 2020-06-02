@@ -147,8 +147,9 @@ const Pizzly = (publishableKey, options) => {
     get: (endpoint[, options]) => {},
     post: (endpoint[, options]) => {},
     put: (endpoint[, options]) => {},
-    patch: (endpoint[, options]) => {},
-    delete: (endpoint[, options]) => {}
+    delete: (endpoint[, options]) => {},
+    head: (endpoint[, options]) => {},
+    patch: (endpoint[, options]) => {}
   }
 }
 ```
