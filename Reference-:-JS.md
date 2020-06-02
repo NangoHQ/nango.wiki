@@ -1,5 +1,3 @@
-# Pizzly JS
-
 Pizzly comes with a JavaScript client, both to connect users and to make requests to an API ([using the proxy mode](https://github.com/Bearer/Pizzly/wiki/Reference-:-Proxy)). To learn about how to use both, have a look to our guide on using Pizzly in a Jamstack. 
 
 ## Installation
