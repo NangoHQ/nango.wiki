@@ -85,7 +85,7 @@ To learn more about how to use Pizzly with the JavaScript client, have a look to
  *
  * @params publishableKey <string> - Your publishable key to authenticate the request
  * @params options <object>
- *  - protocol <string> - The host of your Pizzly's instance (e.g. "https:")
+ *  - protocol <string> - The protocol of your Pizzly's instance (e.g. "https:")
  *  - host <string|number> - The host of your Pizzly's instance (e.g. "example.org")
  *  - port <string|number> - The port of your Pizzly's instance (e.g. "3000")
  *
@@ -117,12 +117,11 @@ const Pizzly = (publishableKey, options) => {
     /**
      * Set the configuration to use
      *
-     * @params configId <string> - The configuration ID
+     * @params setupId <string> - The configuration ID
      * @returns a new integration's instance
      */
 
-    config: (configId) => {},
-    setup: (setupId) => {}, // Alias of config()
+    setup: (setupId) => {},
 
     /**
      * Set the authentication to use
@@ -149,7 +148,7 @@ const Pizzly = (publishableKey, options) => {
     put: (endpoint[, options]) => {},
     delete: (endpoint[, options]) => {},
     head: (endpoint[, options]) => {},
-    patch: (endpoint[, options]) => {}
+    patch: (endpoint[, options]) => {},
   }
 }
 ```
