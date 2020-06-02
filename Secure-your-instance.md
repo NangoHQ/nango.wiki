@@ -125,7 +125,7 @@ To enable Bearer, follow these steps:
 3. Update the following environment variable:
 
 ```bash
-export BEARER_AGENT_KEY="..."
+export BEARER_SECRET_KEY="..."
 ```
 
 4. Accept the changes with: 
