@@ -114,6 +114,32 @@ direnv allow
 yarn build && yarn start
 ```
 
+## Enable Bearer
+
+Bearer.sh provides an agent that can monitor and shield your Pizzly instance from API failures. For example, the agent will automatically retry a request that fails due to a network issue. You can create your own rules and be alerted when something goes wrong in your Slack, by email and more.
+
+To enable Bearer, follow these steps:
+
+1. [Create an account on Bearer.sh](https://www.bearer.sh/), it's free.
+2. Retrieve your secret key [here](https://app.bearer.sh/settings/key).
+3. Update the following environment variable:
+
+```bash
+export BEARER_AGENT_KEY="..."
+```
+
+4. Accept the changes with: 
+```bash
+direnv allow
+```
+
+5. Restart your server for the changes to take effect. Locally, you can enter:
+```bash
+yarn build && yarn start
+```
+
+Each API request will be logged in your Bearer's dashboard, with monitoring, graphs and more. Please note that some features require a paid account.
+
 ## What's next?
 
 Now that your Pizzly instance is secured, here are a few guides that might be helpful:
