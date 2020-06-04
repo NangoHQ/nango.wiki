@@ -14,7 +14,7 @@ This tutorial is intended for those interested in consuming OAuth based APIs, su
 
 * Having a GitHub account ([signup here, it's free](https://github.com/join))
 * [Node.js & npm installed](https://nodejs.dev/how-to-install-nodejs)
-* [Download and install PostgreSQL](https://www.postgresql.org/download/)
+* [Downloa, install, and run PostgreSQL](https://www.postgresql.org/download/)
 
 
 
@@ -60,7 +60,7 @@ http://localhost:8080/
 ## Connect yourself to GitHub
 
 1. On GitHub, [create an OAuth application](https://github.com/settings/applications/new).
-2. Make sure to register the following url as the **Authorization callback URL**:
+2. Make sure to register the following URL as the **Authorization callback URL**:
 
 ```
 http://localhost:8080/auth/callback
@@ -73,25 +73,25 @@ http://localhost:8080/dashboard/github
 ```
 
 4. Click on "Save credentials" and fill the form with the following information:
-   1. Use the "Client ID" / "Client Secret" provided by GitHub in step 2. 
+   1. Use the "Client ID" / "Client Secret" provided by GitHub when creating an OAuth Application. 
    2. For the  `scopes` field, enter `user`. 
    3. Save the form to save the credentials in the database.
 
-5. Open the following page in your browser and click on "Connect to GitHub":
+5. Click the "Connect to GitHub" button, or open the following page in your browser and click on "Connect to GitHub":
 
 ```
 http://localhost:8080/dashboard/github/authentications/connect
 ```
 
-*Tip: when you want to connect your users to an API, you don't need to repeat all these steps. Only the latest one is required. To learn more on how to connect users on your application, read the [Pizzly's connect guide](https://github.com/Bearer/Pizzly/wiki/TODO).*
+*Tip: when you want to connect your users to an API, you don't need to repeat all these steps. Only the last one is required. To learn more on how to connect users on your application, read the [Pizzly's connect guide](https://github.com/Bearer/Pizzly/wiki/TODO).*
 
 
 
-## Retrieve your GitHub's `accessToken`
+## Retrieve your GitHub `accessToken`
 
-While you connected yourself to GitHub, Pizzly has created an `authId`. It's a reference that Pizzly uses to retrieve the OAuth payload, including the `accessToken`. Let's see how to retrieve the information associated with your `authId`.
+When you connected to your GitHub account, Pizzly created an `authId`. It's a reference that Pizzly uses to retrieve the OAuth payload, including the `accessToken`. Let's see how to retrieve the information associated with your `authId`.
 
-1. Grab the `authId` from the step #7 in the previous section. It's something similar to:
+1. Grab the `authId` from step #5 in the previous section. It's something similar to:
 
 ```
 9170f2c0-8957-11ea-ad33-0bc14197b007
