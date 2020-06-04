@@ -86,7 +86,7 @@ To learn more about how to use Pizzly with the JavaScript client, have a look to
  * @params publishableKey <string> - Your publishable key to authenticate the request
  * @params options <object>
  *  - protocol <string> - The protocol of your Pizzly's instance (e.g. "https:")
- *  - host <string|number> - The host of your Pizzly's instance (e.g. "example.org")
+ *  - hostname <string|number> - The hostname of your Pizzly's instance (e.g. "example.org")
  *  - port <string|number> - The port of your Pizzly's instance (e.g. "3000")
  *
  * @returns a new Pizzly instance.
