@@ -15,12 +15,19 @@ The JavaScript client for Pizzly can be imported directly in your page:
 Or installed with a package system: 
 
 ```bash
-npm install pizzly
+npm install pizzly-js
+```
+
+```javascript
+const Pizzly = require('pizzly-js')
+
+// Initialize your code by passing your `publishableKey` and `hostname` as parameters.
+  const pizzly = Pizzly(publishableKey, 'https://...')
 ```
 
 ## Usage
 
-There are two main usages of the Pizzly's JavaScript client.
+There are two main use cases for Pizzly's JavaScript client.
 
 
 ### Connecting to an OAuth based API
@@ -75,7 +82,7 @@ Most common HTTP methods are supported out-of-the-box, including `.get()`, `.pos
 
 ### Other usages
 
-To learn more about how to use Pizzly with the JavaScript client, have a look to the [project's README](/Bearer/Pizzly/tree/master/src/clients/javascript). The full reference is also available below.
+To learn more about how to use Pizzly with the JavaScript client, have a look at the [project's README](/Bearer/Pizzly/tree/master/src/clients/javascript). The full reference is also available below.
 
 ## Reference
 
