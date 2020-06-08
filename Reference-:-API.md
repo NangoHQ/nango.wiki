@@ -1,4 +1,4 @@
-Pizzly comes with an API, which lets you work with your integrations, their configurations and the authentications made.
+Pizzly comes with an API that lets you work with your integrations, their configurations, and the authentications made.
 
 ## Summary
 
@@ -17,9 +17,9 @@ The main endpoints are:
 
 * `/api/:integration` - To retrieve an integration's details (e.g. `/api/github/`) 
 * `/api/:integration/configurations` - To retrieve a list of configurations for that integration
-* `/api/integration/configurations/:setupId` - To request a specific configuration
-* `/api/integration/authentications` - To retrieve a list of authentications for that integration
-* `/api/integration/authentications/:authId` - To request a specific authentication
+* `/api/:integration/configurations/:setupId` - To request a specific configuration
+* `/api/:integration/authentications` - To retrieve a list of authentications for that integration
+* `/api/:integration/authentications/:authId` - To request a specific authentication
 
 ## Authentication
 
@@ -32,7 +32,7 @@ curl -X GET /api/github/configurations \
 
 In Node.js, the request requires some extra work:
 ```javascript
-const fetch = require('fetch-node')
+const fetch = require('node-fetch')
 
 const url = 'http://locahost:8080/api/'
 const secretKey = 'secure-secret-key'
@@ -41,7 +41,7 @@ const authentication = 'Basic ' + Buffer.from(secretKey + ':').toString('base64'
 fetch(url, { headers: { "Authorization": authentication } })
 ```
 
-A common use case of the Pizzly's API is to save an integration's configuration on-the-fly.
+A common use case of the Pizzly API is to save an integration's configuration on-the-fly.
 
 ## Endpoints
 
