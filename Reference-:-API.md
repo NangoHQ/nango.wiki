@@ -1,6 +1,6 @@
 Pizzly comes with an API, which lets you work with your integrations, their configurations and the authentications made.
 
-## Summary:
+## Summary
 
 * [Usage](#usage)
 * [Authentication](#authentication)
