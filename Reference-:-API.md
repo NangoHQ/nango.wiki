@@ -1,10 +1,10 @@
 Pizzly comes with an API, which lets you work with your integrations, their configurations and the authentications made.
 
-Summary:
+## Summary:
 
 * [Usage](#usage)
 * [Authentication](#authentication)
-* [Endpoints](#api-reference)
+* [Endpoints](#endpoints)
   * [Integrations](#working-with-integrations)
   * [Configurations](#working-with-configurations)
   * [Authentications](#working-with-authentications)
@@ -43,7 +43,7 @@ fetch(url, { headers: { "Authorization": authentication } })
 
 A common use case of the Pizzly's API is to save an integration's configuration on-the-fly.
 
-## API Reference
+## Endpoints
 
 ### Working with integrations
 
