@@ -14,7 +14,7 @@ This tutorial is intended for those interested in consuming OAuth based APIs, su
 
 * Having a GitHub account ([signup here, it's free](https://github.com/join))
 * [Node.js & npm installed](https://nodejs.dev/how-to-install-nodejs)
-* [Downloa, install, and run PostgreSQL](https://www.postgresql.org/download/)
+* [Download, install, and run PostgreSQL](https://www.postgresql.org/download/)
 
 
 
@@ -66,15 +66,15 @@ http://localhost:8080/
 http://localhost:8080/auth/callback
 ```
 
-3. Open Pizzly dashboard and select the GitHub API:
+3. Open Pizzly dashboard and select the GitHub API, or access it directly through the following URL:
 
 ```
 http://localhost:8080/dashboard/github
 ```
 
-4. Click on "Save credentials" and fill the form with the following information:
+4. Click on "New Configuration" and input the following information:
    1. Use the "Client ID" / "Client Secret" provided by GitHub when creating an OAuth Application. 
-   2. For the  `scopes` field, enter `user`. 
+   2. For the `scopes` field, enter `user`. 
    3. Save the form to save the credentials in the database.
 
 5. Click the "Connect to GitHub" button, or open the following page in your browser and click on "Connect to GitHub":
@@ -83,7 +83,7 @@ http://localhost:8080/dashboard/github
 http://localhost:8080/dashboard/github/authentications/connect
 ```
 
-*Tip: when you want to connect your users to an API, you don't need to repeat all these steps. Only the last one is required. To learn more on how to connect users on your application, read the [Pizzly's connect guide](https://github.com/Bearer/Pizzly/wiki/TODO).*
+*Tip: when you want to connect your users to an API, you don't need to repeat all these steps. Only the last one, "Connect to GitHub", is required. To learn more on how to connect users on your application, read the [Pizzly's connect guide](https://github.com/Bearer/Pizzly/wiki/TODO).*
 
 
 
@@ -159,7 +159,7 @@ axios
 
 This snippet does two requests:
 
-1. First, it fetch the OAuth payload from Pizzly to retrieve the `accessToken`;
+1. First, it fetches the OAuth payload from Pizzly to retrieve the `accessToken`;
 2. Then, it makes an authenticated request to GitHub using that `accessToken`.
 
 
@@ -170,18 +170,18 @@ curl -X GET http://localhost:8080/proxy/github/user \
  -H "Pizzly-Auth-Id: 0c6ced70-a029-11ea-90f3-ddcda33824a1"
 ```
 
-From your application's point of view, this snippet does one request directly to the Pizzly instance. Behind the scene, here's what's happening:
+From your application's point of view, this snippet does one request directly to the Pizzly instance. Behind the scenes, here's what's happening:
 
 1. Pizzly receives the request and queries the database to retrieve the user's `accessToken`.
 2. It uses the `accessToken` to make an authenticated request to the GitHub API.
-3. And send the response back to your application.
+3. Finally, it sends the response back to your application.
 
 
 
-There are two main benefit from using Pizzly as a proxy:
+There are two main benefits of using Pizzly as a proxy:
 
-- In case needed, Pizzly will automatically refresh the token before requesting the third-party API.
-- You can use the [Pizzly's JS](./Reference-:-JS) client to query APIs right from your frontend
+- If needed, Pizzly will automatically refresh the token before requesting the third-party API's resource.
+- You can use the [Pizzly's JS](./Reference-:-JS) client to query APIs right from your frontend.
 
 
 
