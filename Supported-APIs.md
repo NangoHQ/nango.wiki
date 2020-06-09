@@ -10,62 +10,62 @@ If the API you are looking to integrate with is not listed below, [learn how to 
 
 | API *(in alphabetical order)* | Links |
 |--|--|
-| Adobe Sign | [Configuration](/Bearer/Pizzly/tree/master/integrations/adobe-sign.json) |
-| Asana | [Configuration](/Bearer/Pizzly/tree/master/integrations/asana.json) |
-| Basecamp | [Configuration](/Bearer/Pizzly/tree/master/integrations/basecamp.json) |
-| BitBucket | [Configuration](/Bearer/Pizzly/tree/master/integrations/bitbucket.json) |
-| Cronofy | [Configuration](/Bearer/Pizzly/tree/master/integrations/cronofy.json) |
-| Docusign | [Configuration](/Bearer/Pizzly/tree/master/integrations/docusign.json) |
-| Dropbox | [Configuration](/Bearer/Pizzly/tree/master/integrations/dropbox.json) |
-| Eventbrite | [Configuration](/Bearer/Pizzly/tree/master/integrations/eventbrite.json) |
-| Facebook | [Configuration](/Bearer/Pizzly/tree/master/integrations/facebook.json) |
-| Freshbooks | [Configuration](/Bearer/Pizzly/tree/master/integrations/freshbooks.json) |
-| Front | [Configuration](/Bearer/Pizzly/tree/master/integrations/front.json) |
-| FullContact | [Configuration](/Bearer/Pizzly/tree/master/integrations/full-contact.json) |
-| GitHub | [Configuration](/Bearer/Pizzly/tree/master/integrations/github.json) |
-| GitLab | [Configuration](/Bearer/Pizzly/tree/master/integrations/gitlab.json) |
-| Google Calendar | [Configuration](/Bearer/Pizzly/tree/master/integrations/google-calendar.json) |
-| Google Contacts | [Configuration](/Bearer/Pizzly/tree/master/integrations/google-contacts.json) |
-| Google Docs | [Configuration](/Bearer/Pizzly/tree/master/integrations/google-docs.json) |
-| Google Drive | [Configuration](/Bearer/Pizzly/tree/master/integrations/google-drive.json) |
-| Gmail | [Configuration](/Bearer/Pizzly/tree/master/integrations/google-mail.json) |
-| Google Sheets | [Configuration](/Bearer/Pizzly/tree/master/integrations/google-sheets.json) |
-| Hootsuite | [Configuration](/Bearer/Pizzly/tree/master/integrations/hootsuite.json) |
-| Hubspot | [Configuration](/Bearer/Pizzly/tree/master/integrations/hubspot.json) |
-| imgur | [Configuration](/Bearer/Pizzly/tree/master/integrations/imgur.json) |
-| Intercom | [Configuration](/Bearer/Pizzly/tree/master/integrations/intercom.json) |
-| Jira | [Configuration](/Bearer/Pizzly/tree/master/integrations/jira.json) |
-| Linkedin | [Configuration](/Bearer/Pizzly/tree/master/integrations/linkedin.json) |
-| Microsoft OneDrive | [Configuration](/Bearer/Pizzly/tree/master/integrations/microsoft-one-drive.json) |
-| Microsoft OneNote | [Configuration](/Bearer/Pizzly/tree/master/integrations/microsoft-one-note.json) |
-| Microsoft Teams | [Configuration](/Bearer/Pizzly/tree/master/integrations/microsoft-teams.json) |
-| Moltin | [Configuration](/Bearer/Pizzly/tree/master/integrations/moltin.json) |
-| Scaleway | [Configuration](/Bearer/Pizzly/tree/master/integrations/online.json) |
-| Pinterest | [Configuration](/Bearer/Pizzly/tree/master/integrations/pinterest.json) |
-| Product Hunt | [Configuration](/Bearer/Pizzly/tree/master/integrations/product-hunt.json) |
-| Quickbooks Sandbox | [Configuration](/Bearer/Pizzly/tree/master/integrations/quickbooks-sandbox.json) |
-| Quickbooks | [Configuration](/Bearer/Pizzly/tree/master/integrations/quickbooks.json) |
-| Reddit | [Configuration](/Bearer/Pizzly/tree/master/integrations/reddit.json) |
-| Revolut (sandbox) | [Configuration](/Bearer/Pizzly/tree/master/integrations/revolut-sandbox.json) |
-| Salesforce | [Configuration](/Bearer/Pizzly/tree/master/integrations/salesforce.json) |
-| Sellsy | [Configuration](/Bearer/Pizzly/tree/master/integrations/sellsy.json) |
-| Shopify | [Configuration](/Bearer/Pizzly/tree/master/integrations/shopify.json) |
-| Slack | [Configuration](/Bearer/Pizzly/tree/master/integrations/slack.json) |
-| Snov.io | [Configuration](/Bearer/Pizzly/tree/master/integrations/snov.json) |
-| Survey Monkey | [Configuration](/Bearer/Pizzly/tree/master/integrations/survey-monkey.json) |
-| Todoist | [Configuration](/Bearer/Pizzly/tree/master/integrations/todoist.json) |
-| Trello | [Configuration](/Bearer/Pizzly/tree/master/integrations/trello.json) |
-| Twist | [Configuration](/Bearer/Pizzly/tree/master/integrations/twist.json) |
-| Twitch | [Configuration](/Bearer/Pizzly/tree/master/integrations/twitch.json) |
-| Twitter | [Configuration](/Bearer/Pizzly/tree/master/integrations/twitter.json) |
-| Typeform | [Configuration](/Bearer/Pizzly/tree/master/integrations/typeform.json) |
-| Unsplash | [Configuration](/Bearer/Pizzly/tree/master/integrations/unsplash.json) |
-| WhatsApp | [Configuration](/Bearer/Pizzly/tree/master/integrations/whatsapp.json) |
-| Xero | [Configuration](/Bearer/Pizzly/tree/master/integrations/xero.json) |
-| YouTube | [Configuration](/Bearer/Pizzly/tree/master/integrations/youtube.json) |
-| Zendesk Chat | [Configuration](/Bearer/Pizzly/tree/master/integrations/zendesk-chat.json) |
-| Zoho Books | [Configuration](/Bearer/Pizzly/tree/master/integrations/zoho-books.json) |
-| Zoho CRM | [Configuration](/Bearer/Pizzly/tree/master/integrations/zoho-crm.json) |
-| Zoho Invoice | [Configuration](/Bearer/Pizzly/tree/master/integrations/zoho-invoices.json) |
-| Zoho Subscriptions | [Configuration](/Bearer/Pizzly/tree/master/integrations/zoho-subscriptions.json) |
-| Zoom | [Configuration](/Bearer/Pizzly/tree/master/integrations/zoom.json) |
+| Adobe Sign | [Official website](https://acrobat.adobe.com/us/en/sign.html) - [Documentation](https://www.adobe.io/apis/documentcloud/sign/docs.html) - [Configuration file](/Bearer/Pizzly/tree/master/integrations/adobe-sign.json) |
+| Asana | [Configuration file](/Bearer/Pizzly/tree/master/integrations/asana.json) |
+| Basecamp | [Configuration file](/Bearer/Pizzly/tree/master/integrations/basecamp.json) |
+| BitBucket | [Configuration file](/Bearer/Pizzly/tree/master/integrations/bitbucket.json) |
+| Cronofy | [Configuration file](/Bearer/Pizzly/tree/master/integrations/cronofy.json) |
+| Docusign | [Configuration file](/Bearer/Pizzly/tree/master/integrations/docusign.json) |
+| Dropbox | [Configuration file](/Bearer/Pizzly/tree/master/integrations/dropbox.json) |
+| Eventbrite | [Configuration file](/Bearer/Pizzly/tree/master/integrations/eventbrite.json) |
+| Facebook | [Configuration file](/Bearer/Pizzly/tree/master/integrations/facebook.json) |
+| Freshbooks | [Configuration file](/Bearer/Pizzly/tree/master/integrations/freshbooks.json) |
+| Front | [Configuration file](/Bearer/Pizzly/tree/master/integrations/front.json) |
+| FullContact | [Configuration file](/Bearer/Pizzly/tree/master/integrations/full-contact.json) |
+| GitHub | [Configuration file](/Bearer/Pizzly/tree/master/integrations/github.json) |
+| GitLab | [Configuration file](/Bearer/Pizzly/tree/master/integrations/gitlab.json) |
+| Google Calendar | [Official website](https://calendar.google.com) - [Documentation](https://developers.google.com/calendar) - [Configuration file](/Bearer/Pizzly/tree/master/integrations/google-calendar.json) |
+| Google Contacts | [Official website](https://contacts.google.com/) - [Documentation](https://developers.google.com/contacts/v3) - [Configuration file](/Bearer/Pizzly/tree/master/integrations/google-contacts.json) |
+| Google Docs | [Official website](https://docs.google.com) - [Documentation](https://developers.google.com/docs/api) - [Configuration file](/Bearer/Pizzly/tree/master/integrations/google-docs.json) |
+| Google Drive | [Official website](https://drive.google.com) - [Documentation](https://developers.google.com/drive) - [Configuration file](/Bearer/Pizzly/tree/master/integrations/google-drive.json) |
+| Gmail | [Official website](https://mail.google.com) - [Documentation](https://developers.google.com/gmail/api) - [Configuration file](/Bearer/Pizzly/tree/master/integrations/google-mail.json) |
+| Google Sheets | [Official website](https://sheets.google.com) - [Documentation](https://developers.google.com/sheets/api) - [Configuration file](/Bearer/Pizzly/tree/master/integrations/google-sheets.json) |
+| Hootsuite | [Configuration file](/Bearer/Pizzly/tree/master/integrations/hootsuite.json) |
+| Hubspot | [Configuration file](/Bearer/Pizzly/tree/master/integrations/hubspot.json) |
+| imgur | [Configuration file](/Bearer/Pizzly/tree/master/integrations/imgur.json) |
+| Intercom | [Configuration file](/Bearer/Pizzly/tree/master/integrations/intercom.json) |
+| Jira | [Configuration file](/Bearer/Pizzly/tree/master/integrations/jira.json) |
+| Linkedin | [Configuration file](/Bearer/Pizzly/tree/master/integrations/linkedin.json) |
+| Microsoft OneDrive | [Configuration file](/Bearer/Pizzly/tree/master/integrations/microsoft-one-drive.json) |
+| Microsoft OneNote | [Configuration file](/Bearer/Pizzly/tree/master/integrations/microsoft-one-note.json) |
+| Microsoft Teams | [Configuration file](/Bearer/Pizzly/tree/master/integrations/microsoft-teams.json) |
+| Moltin | [Configuration file](/Bearer/Pizzly/tree/master/integrations/moltin.json) |
+| Scaleway | [Configuration file](/Bearer/Pizzly/tree/master/integrations/online.json) |
+| Pinterest | [Configuration file](/Bearer/Pizzly/tree/master/integrations/pinterest.json) |
+| Product Hunt | [Configuration file](/Bearer/Pizzly/tree/master/integrations/product-hunt.json) |
+| Quickbooks Sandbox | [Configuration file](/Bearer/Pizzly/tree/master/integrations/quickbooks-sandbox.json) |
+| Quickbooks | [Configuration file](/Bearer/Pizzly/tree/master/integrations/quickbooks.json) |
+| Reddit | [Configuration file](/Bearer/Pizzly/tree/master/integrations/reddit.json) |
+| Revolut (sandbox) | [Configuration file](/Bearer/Pizzly/tree/master/integrations/revolut-sandbox.json) |
+| Salesforce | [Configuration file](/Bearer/Pizzly/tree/master/integrations/salesforce.json) |
+| Sellsy | [Configuration file](/Bearer/Pizzly/tree/master/integrations/sellsy.json) |
+| Shopify | [Configuration file](/Bearer/Pizzly/tree/master/integrations/shopify.json) |
+| Slack | [Configuration file](/Bearer/Pizzly/tree/master/integrations/slack.json) |
+| Snov.io | [Configuration file](/Bearer/Pizzly/tree/master/integrations/snov.json) |
+| Survey Monkey | [Configuration file](/Bearer/Pizzly/tree/master/integrations/survey-monkey.json) |
+| Todoist | [Configuration file](/Bearer/Pizzly/tree/master/integrations/todoist.json) |
+| Trello | [Configuration file](/Bearer/Pizzly/tree/master/integrations/trello.json) |
+| Twist | [Configuration file](/Bearer/Pizzly/tree/master/integrations/twist.json) |
+| Twitch | [Configuration file](/Bearer/Pizzly/tree/master/integrations/twitch.json) |
+| Twitter | [Official website](https://twitter.com) - [Documentation](https://developer.twitter.com/en/docs) - [Configuration file](/Bearer/Pizzly/tree/master/integrations/twitter.json) |
+| Typeform | [Official website](https://www.typeform.com) - [Documentation](https://developer.typeform.com/) - [Configuration file](/Bearer/Pizzly/tree/master/integrations/typeform.json) |
+| Unsplash | [Configuration file](/Bearer/Pizzly/tree/master/integrations/unsplash.json) |
+| WhatsApp | [Configuration file](/Bearer/Pizzly/tree/master/integrations/whatsapp.json) |
+| Xero | [Configuration file](/Bearer/Pizzly/tree/master/integrations/xero.json) |
+| YouTube | [Configuration file](/Bearer/Pizzly/tree/master/integrations/youtube.json) |
+| Zendesk Chat | [Configuration file](/Bearer/Pizzly/tree/master/integrations/zendesk-chat.json) |
+| Zoho Books | [Configuration file](/Bearer/Pizzly/tree/master/integrations/zoho-books.json) |
+| Zoho CRM | [Configuration file](/Bearer/Pizzly/tree/master/integrations/zoho-crm.json) |
+| Zoho Invoice | [Configuration file](/Bearer/Pizzly/tree/master/integrations/zoho-invoices.json) |
+| Zoho Subscriptions | [Configuration file](/Bearer/Pizzly/tree/master/integrations/zoho-subscriptions.json) |
+| Zoom | [Configuration file](/Bearer/Pizzly/tree/master/integrations/zoom.json) |
