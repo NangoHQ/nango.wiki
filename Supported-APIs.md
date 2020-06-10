@@ -68,4 +68,4 @@ If the API you are looking to integrate with is not listed below, [learn how to 
 | Zoho CRM | [Configuration file](/Bearer/Pizzly/tree/master/integrations/zoho-crm.json) |
 | Zoho Invoice | [Configuration file](/Bearer/Pizzly/tree/master/integrations/zoho-invoices.json) |
 | Zoho Subscriptions | [Configuration file](/Bearer/Pizzly/tree/master/integrations/zoho-subscriptions.json) |
-| Zoom | [Configuration file](/Bearer/Pizzly/tree/master/integrations/zoom.json) |
+| Zoom | [Official website](https://www.zoom.com) - [Documentation](https://marketplace.zoom.us/docs/api-reference/zoom-api) - [Configuration file](/Bearer/Pizzly/tree/master/integrations/zoom.json) |
