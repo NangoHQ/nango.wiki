@@ -1,8 +1,4 @@
-# Reference : Auth
-
 Pizzly helps developers handle OAuth-dances with ease. If you are not sure what an OAuth-dance is or if you're curious about how Pizzly make it easy, read on.
-
-
 
 ## What is OAuth?
 
