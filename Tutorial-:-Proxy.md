@@ -1,5 +1,3 @@
-#Tutorial : Proxy
-
 This tutorial is intended for those interested in **consuming OAuth based APIs from an application's frontend** (aka in JavaScript). If you are looking for integrating with an API from a backend (in NodeJS, Python, Ruby, etc.), have a look to the [Getting started](./Getting-Started) instead.
 
 As an example, this tutorial uses the Google Sheets API. But all concepts are applicable to any API using OAuth as an authentication method.
@@ -12,35 +10,26 @@ As an example, this tutorial uses the Google Sheets API. But all concepts are ap
 * Performing a first request to create a spreadsheet;
 * Performing a second request to push data into the spreadsheet.
 
-
-
 ## Prerequisites
 
 * Having a Google account ([signup here, it's free](accounts.google.com/))
-
 * Some know-how with JavaScript
 
-
-
 *Note: to build a production-ready integration with Google Sheets, you should also need to setup your very own Pizzly instance as well as creating a Google Cloud Project with the Google Sheets API enabled on it. But to get started as quickly as possible, we will skip these two requirements for now and use a demo instance of Pizzly that is already setup with the Google Sheets API.*
-
-
 
 ## Installing Pizzly JS on your application
 
 The JavaScript client for Pizzly can be imported directly in your page:
 
-```
+```html
 <script src="https://cdn.jsdelivr.net/npm/pizzly-js@latest/dist/index.umd.min.js"></script>
 ```
 
 Or install it with a package system:
 
-```
+```bash
 npm install pizzly-js
 ```
-
-
 
 ## Connecting to the Google Sheets API
 
@@ -115,24 +104,19 @@ serve
 
 5. Now open your browser:
 
-````
+````bash
 http://localhost:5000/
 ````
 
 6. Open your developer's console and click on "Connect to Google Sheets". In a few click, you should have connected yourself!
 
-
-
 The snippet above triggers a connection to the Google Sheets API in a few lines of code. On success, it returns an `authId` which is a concept introduced by Pizzly. To keep it short, the `authId` is a unique reference of the OAuth-dance. Behind this reference, Pizzly stores the `access_token` and `refresh_token` required by the Google Sheets API to perform requests to it.
-
-
 
 ## Creating a spreadsheet
 
 With your `authId` above, we can perform authenticated requests to the Google Sheets API.
 
 1. Open the `index.html` file again and copy/paste the code below:
-
 ```html
 <!DOCTYPE html>
 <html>
@@ -223,25 +207,20 @@ function createSpreadsheet() {
   pizzly
     .integration("google-sheets")
     .auth(myAuthId)
-    .post("/spreadsheets")
-    .then((response) => response.json())
+    .post("/spreadsheets") // POST request to Google Sheets
+    .then((response) => response.json()) // Handle response
     .then((data) => {
-   		console.log("Spreadsheet created!", data);
+       console.log("Spreadsheet created!", data);
     })
     .catch(console.error);
 }
 ```
 
-
-
 ## Pushing data to a spreadsheet
 
 Now that we know how to create a spreadsheet, let's add some data to it. The Google Sheets API provides an handy endpoint for that, called [`append`](https://developers.google.com/sheets/api/reference/rest/v4/spreadsheets.values/append).
 
-
-
 1. Open the `index.html` file again and copy/paste the code below:
-
 ```html
 <!DOCTYPE html>
 <html>
