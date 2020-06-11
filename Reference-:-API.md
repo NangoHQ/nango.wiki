@@ -60,7 +60,7 @@ curl -X GET /api/github
 It returns something like:
 ```json
 {
-  "object": "integration"
+  "object": "integration",
   "id": "github",
   "name": "GitHub",
   "image": "http://logo.clearbit.com/github.com",
@@ -72,9 +72,7 @@ It returns something like:
     "authorizationParams": {},
     "auth": {
       "accessType": "offline"
-    },
-    "setupKeyLabel": "Client ID",
-    "setupSecretLabel": "Client Secret"
+    }
   },
   "request": {
     "baseURL": "https://api.github.com/",
@@ -144,6 +142,7 @@ It returns something like:
 
 #### Update a configuration
 
+To update a configuration:
 ```bash
 curl -X PUT /api/github/configurations/72184458-7751-41fe-8dcc-0251ab2cc578 \
 -H "Content-Type: application/json" \
@@ -153,7 +152,7 @@ curl -X PUT /api/github/configurations/72184458-7751-41fe-8dcc-0251ab2cc578 \
 It returns something like:
 ```json
 {
-  "message": "Configuration registered",
+  "message": "Configuration updated",
   "configuration": {
   "object": "configuration",
     "id": "a3ef22ba-8916-424f-b613-9e8608026094",
@@ -168,6 +167,7 @@ It returns something like:
 
 #### Delete a configuration
 
+To delete a configuration:
 ```bash
 curl -X DELETE /api/github/configurations/72184458-7751-41fe-8dcc-0251ab2cc578 \
 ```
