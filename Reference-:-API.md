@@ -41,7 +41,7 @@ fetch(url, { headers: { "Authorization": authentication } })
 
 The API endpoints are organized around 3 objects:
 
-* [Integrations](#Integrations) - i.e. how Pizzly integrates with API both to authenticate and perform requests to it; 
+* [Integrations](#Integrations) - i.e. how Pizzly integrates with an API; 
 * [Configurations](#Configurations) - i.e. the credentials and scopes of your application;
 * [Authentications](#Authentications) - i.e. the [`authId`](Reference-:-Auth#the-authid-concept) retrieved after performing an OAuth-dance.
 
