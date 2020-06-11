@@ -1,4 +1,4 @@
-Pizzly comes with an API that lets you work with your integrations, their configurations, and the authentications made.
+On top of the dashboard, Pizzly comes with a RESTful API, that lets you programmatically work with your integrations, their configurations, and the authentications made. If you are looking for the APIs supported by Pizzly, [have a look to this article](./Supported-APIs).
 
 ## Summary
 
