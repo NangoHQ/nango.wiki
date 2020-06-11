@@ -331,10 +331,10 @@ Now that we know how to create a spreadsheet, let's add some data to it. The Goo
 </html>
 ```
 
-
-
 2. Using `serve` again, open your browser and follow the steps 1 to 3. To see the results, open your developer's console:
 
 ```
 http://localhost:5000/
 ```
+
+That's it!
