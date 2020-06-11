@@ -179,6 +179,8 @@ It returns something like:
 
 ### Authentications
 
+Authentications (aka `authId`) act as references to the OAuth payload (aka the `access_token` and `refresh_token`). If you are not familiar with the concept of `authId` introduced by Pizzly, have a look at the [Auth reference](./Reference-:-Auth#the-authid-concept).
+
 #### Retrieve an authentication
 
 To retrieve the OAuth payload associated to an `authId`, perform a `GET` request as follows:
@@ -204,11 +206,12 @@ It returns something like:
 
 #### Delete an authentication
 
-It returns something like:
+To delete an authentication:
 ```bash
 curl -X DELETE /api/github/authentications/1994cc00-a4d6-11ea-9187-b798bad9d2ac
 ```
 
+It returns something like:
 ```json
 { "message": "Authentication removed" }
 ```
