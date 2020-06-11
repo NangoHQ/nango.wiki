@@ -132,9 +132,9 @@ curl http://localhost:8080/api/github/authentications/REPLACE-WITH-YOUR-AUTH-ID
 
 ## Make an authenticated request to GitHub
 
-The example below uses Node.js, as it's the main language of Pizzly, but the concept is applicable to any programming language.
+<!--The example below uses Node.js, as it's the main language of Pizzly, but the concept is applicable to any programming language.
 
-<!--```javascript
+```javascript
 const axios = require('axios')
 
 const PIZZLY_INSTANCE = 'http://localhost:8080'
@@ -165,9 +165,11 @@ This snippet does two requests:
 
 To reduce the number of requests, your Pizzly instance can work as a proxy. Here's an example (in Node.js again):
 -->
+
+Retrieve your GitHub profile information by running this cURL command:
 ```bash
 curl -X GET http://localhost:8080/proxy/github/user \
- -H "Pizzly-Auth-Id: 0c6ced70-a029-11ea-90f3-ddcda33824a1"
+ -H "Pizzly-Auth-Id: REPLACE-WITH-YOUR-AUTH-ID"
 ```
 
 From your application's point of view, this snippet does one request directly to the Pizzly instance. Behind the scenes, here's what's happening:
