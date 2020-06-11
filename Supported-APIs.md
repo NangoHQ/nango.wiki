@@ -65,4 +65,6 @@ Each item corresponds to a `.json` configuration file located within the `/integ
 | Zoho Subscriptions | [Configuration file](/Bearer/Pizzly/tree/master/integrations/zoho-subscriptions.json) |
 | Zoom | [Official website](https://www.zoom.com) - [Documentation](https://marketplace.zoom.us/docs/api-reference/zoom-api) - [Configuration file](/Bearer/Pizzly/tree/master/integrations/zoom.json) |
 
-Note that the list above is not exhaustive. Any APIs using OAuth2.0 and/or OAuth1 as the authentication method should be compatible with Pizzly. If the API you are looking to integrate with is not listed below, [learn how to create your own integration configuration file](./TODO).
+Note that the list above is not exhaustive. Any APIs using OAuth2.0 and/or OAuth1 as the authentication method is compatible with Pizzly. 
+
+If the API you are looking for is not listed here, [learn how to create your own integration configuration file](./TODO).
