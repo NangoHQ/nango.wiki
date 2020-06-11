@@ -17,7 +17,7 @@ Each item corresponds to a `.json` configuration file located within the `/integ
 | Freshbooks | [Configuration file](/Bearer/Pizzly/tree/master/integrations/freshbooks.json) |
 | Front | [Configuration file](/Bearer/Pizzly/tree/master/integrations/front.json) |
 | FullContact | [Configuration file](/Bearer/Pizzly/tree/master/integrations/full-contact.json) |
-| GitHub | [Configuration file](/Bearer/Pizzly/tree/master/integrations/github.json) |
+| GitHub | [Official website](https://github.com) - [Documentation](https://developer.github.com/) - [Configuration file](/Bearer/Pizzly/tree/master/integrations/github.json) |
 | GitLab | [Configuration file](/Bearer/Pizzly/tree/master/integrations/gitlab.json) |
 | Google Calendar | [Official website](https://calendar.google.com) - [Documentation](https://developers.google.com/calendar) - [Configuration file](/Bearer/Pizzly/tree/master/integrations/google-calendar.json) |
 | Google Contacts | [Official website](https://contacts.google.com/) - [Documentation](https://developers.google.com/contacts/v3) - [Configuration file](/Bearer/Pizzly/tree/master/integrations/google-contacts.json) |
