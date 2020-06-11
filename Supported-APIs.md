@@ -1,12 +1,7 @@
-Pizzly supports more than 50 APIs *out-of-the-box* including OAuth-based APIs, such as:
+Below is a list of the APIs preconfigured to work with Pizzly. 
 
-* Google APIs (such as Google Sheets, Gmail, etc.)
-* Facebook
-* Salesforce
+Each item corresponds to a `.json` configuration file located within the `/integrations` folder. That file tells Pizzly both how to authenticate and request the API. 
 
-Below is a list of the APIs preconfigured to work with Pizzly. Each item corresponds to a `.json` configuration file that tells Pizzly both how to authenticate and request the API. Note that the list is not exhaustive. Any APIs using OAuth2.0 and/or OAuth1 as the authentication method should be compatible with Pizzly. 
-
-If the API you are looking to integrate with is not listed below, [learn how to create your own integration configuration file](./TODO).
 
 | API *(in alphabetical order)* | Links |
 |--|--|
@@ -69,3 +64,5 @@ If the API you are looking to integrate with is not listed below, [learn how to 
 | Zoho Invoice | [Configuration file](/Bearer/Pizzly/tree/master/integrations/zoho-invoices.json) |
 | Zoho Subscriptions | [Configuration file](/Bearer/Pizzly/tree/master/integrations/zoho-subscriptions.json) |
 | Zoom | [Official website](https://www.zoom.com) - [Documentation](https://marketplace.zoom.us/docs/api-reference/zoom-api) - [Configuration file](/Bearer/Pizzly/tree/master/integrations/zoom.json) |
+
+Note that the list above is not exhaustive. Any APIs using OAuth2.0 and/or OAuth1 as the authentication method should be compatible with Pizzly. If the API you are looking to integrate with is not listed below, [learn how to create your own integration configuration file](./TODO).
