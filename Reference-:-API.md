@@ -1,17 +1,8 @@
-On top of the dashboard, Pizzly comes with a RESTful API, that lets you programmatically work with your integrations, their configurations, and the authentications made. If you are looking for the APIs supported by Pizzly, [have a look to this article](./Supported-APIs).
+On top of the dashboard, Pizzly comes with a REST API, that lets you programmatically work with your integrations, their configurations, and the authentications made. If you are looking for the APIs supported by Pizzly, [have a look to this article](./Supported-APIs) instead.
 
-## Summary
+## Overview
 
-* [Usage](#usage)
-* [Authentication](#authentication)
-* [Endpoints](#endpoints)
-  * [Integrations](#working-with-integrations)
-  * [Configurations](#working-with-configurations)
-  * [Authentications](#working-with-authentications)
-
-## Usage
-
-The API is REST-inspired, meaning that you query it with HTTP methods where `GET` = retrieve, `PUT` = save, `POST` = update and `DELETE` = delete. The API accepts and returns JSON objects.
+The API is REST inspired, meaning that you query it with HTTP methods where `GET` = retrieve, `PUT` = save, `POST` = update and `DELETE` = delete. The API accepts and returns JSON objects.
 
 The main endpoints are: 
 
@@ -21,9 +12,14 @@ The main endpoints are:
 * `/api/:integration/authentications` - To retrieve a list of authentications for that integration
 * `/api/:integration/authentications/:authId` - To request a specific authentication
 
+While most actions are available through the dashboard, there are two common use cases wit Pizzly's API:
+
+* saving an integration's configuration on-the-fly (`POST /api/:integration/configurations`);
+* retrieving an OAuth payload (`GET /api/:integration/authentications`).
+
 ## Authentication
 
-After securing your Pizzly's instance, all requests to the API must be authenticated with a secret key. Here's an example in curl on how to make an authenticated request:
+After having [secured your Pizzly's instance](./Secure-your-instance) _(recommended)_, all requests to the API must be authenticated with a secret key. Here's an example in curl on how to make an authenticated request:
 
 ```bash
 curl -X GET /api/github/configurations \
@@ -41,63 +37,109 @@ const authentication = 'Basic ' + Buffer.from(secretKey + ':').toString('base64'
 fetch(url, { headers: { "Authorization": authentication } })
 ```
 
-A common use case of the Pizzly API is to save an integration's configuration on-the-fly.
-
 ## Endpoints
 
-### Working with integrations
+The API endpoints are organized around 3 objects:
+
+* [Integrations](#Integrations) - i.e. how Pizzly integrates with API both to authenticate and perform requests to it; 
+* [Configurations](#Configurations) - i.e. the credentials and scopes of your application;
+* [Authentications](#Authentications) - i.e. the [`authId`](Reference-:-Auth#the-authid-concept) retrieved after performing an OAuth-dance.
+
+### Integrations
+
+An integration is a `.json` file that tells Pizzly how to integrate with an API. All available integrations on your Pizzly's intance are stored under `/integrations` folder.
 
 #### Retrieve an integration's details
 
+To retrieve an integration's details, peform a `GET` request. 
+
 ```bash
 curl -X GET /api/github
-
-# Returns:
-#
-# {
-#   "id": "github",
-#   "object": "integration",
-#   "...": "..."
-# }
-#
 ```
 
-### Working with configurations
+It returns something like:
+```json
+{
+  "object": "integration"
+  "id": "github",
+  "name": "GitHub",
+  "image": "http://logo.clearbit.com/github.com",
+  "auth": {
+    "authorizationURL": "https://github.com/login/oauth/authorize",
+    "tokenURL": "https://github.com/login/oauth/access_token",
+    "authType": "OAUTH2",
+    "tokenParams": {},
+    "authorizationParams": {},
+    "auth": {
+      "accessType": "offline"
+    },
+    "setupKeyLabel": "Client ID",
+    "setupSecretLabel": "Client Secret"
+  },
+  "request": {
+    "baseURL": "https://api.github.com/",
+    "headers": {
+      "Accept": "application/vnd.github.v3+json",
+      "Authorization": "token ${auth.accessToken}",
+      "User-Agent": "Pizzly"
+    }
+  },
+  
+}
+```
+
+### Configurations
+
+The API provider will provide you an interface to create your application and retrieve a pair of credentials (clientId/clientSecret for OAuth2, consumerKey/consumerSecret for OAuth1). These credentials alongside the scopes form together the configuration of your integration.
 
 #### Save a new configuration
+
+While the dashboard lets you save configuration from a browser, you can also save them programmatically. This is particularly useful when you have a batch of configurations to save or you provide a way to save third-party credentials.
 
 ```bash
 curl -X POST /api/github/configurations \
 -H "Content-Type: application/json" \
 -d '{"credentials": { "clientId": "...", "clientSecret": "..." }}'
+```
 
-# Returns:
-#
-# {
-#   "message": "Configuration registered",
-#   "configuration": {
-#       "id": "....",
-#       "object": "configuration",
-#       "...": "..."
-#   }
-# }
-#
+It returns something like:
+```json
+{
+  "message": "Configuration registered",
+  "configuration": {
+  "object": "configuration",
+    "id": "a3ef22ba-8916-424f-b613-9e8608026094",
+    "scopes": [
+      "user:email"
+    ],
+    "credentials": {
+      "clientId": "e9ca***************",
+      "clientSecret": "a2f0***********************"
+    }
+  }
+}
 ```
 
 #### Retrieve a configuration
 
+To retrieve a configuration, 
 ```bash
 curl -X GET /api/github/configurations/72184458-7751-41fe-8dcc-0251ab2cc578
+```
 
-# Returns:
-#
-# {
-#   "id": "....",
-#   "object": "configuration",
-#   "credentials": { "clientId": "...", "clientSecret": "..." }
-#   "scopes": ["..."]
-# }
-#
+It returns something like:
+```json
+{
+  "object": "configuration",
+  "id": "a3ef22ba-8916-424f-b613-9e8608026094",
+  "scopes": [
+    "user:email"
+  ],
+  "credentials": {
+    "clientId": "e9ca***************",
+    "clientSecret": "a2f0***********************"
+  }
+}
 ```
 
 #### Update a configuration
@@ -105,26 +147,37 @@ curl -X GET /api/github/configurations/72184458-7751-41fe-8dcc-0251ab2cc578
 ```bash
 curl -X PUT /api/github/configurations/72184458-7751-41fe-8dcc-0251ab2cc578 \
 -H "Content-Type: application/json" \
--d '{"credentials": { "clientId": "new_id", "clientSecret": "..." }}'
+-d '{"credentials": { "clientId": "abcd***************", "clientSecret": "1234***********************" }}'
+```
 
-# Should return something like:
-#
-# { "message": "Configuration updated" }
-#
+It returns something like:
+```json
+{
+  "message": "Configuration registered",
+  "configuration": {
+  "object": "configuration",
+    "id": "a3ef22ba-8916-424f-b613-9e8608026094",
+    "scopes": [],
+    "credentials": {
+      "clientId": "abcd***************",
+      "clientSecret": "1234***********************"
+    }
+  }
+}
 ```
 
 #### Delete a configuration
 
 ```bash
 curl -X DELETE /api/github/configurations/72184458-7751-41fe-8dcc-0251ab2cc578 \
-
-# Returns:
-#
-# { "message": "Configuration removed" }
-#
 ```
 
-### Working with authentications
+It returns something like:
+```json
+{ "message": "Configuration removed" }
+```
+
+### Authentications
 
 #### Retrieve an authentication
 
