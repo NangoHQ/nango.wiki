@@ -181,26 +181,34 @@ It returns something like:
 
 #### Retrieve an authentication
 
-```bash
-curl -X GET /api/github/authentications/
+To retrieve the OAuth payload associated to an `authId`, perform a `GET` request as follows:
 
-# Returns:
-#
-# {
-#   "id": "....",
-#   "object": "authentication",
-#   "...": "..."
-# }
-#
+```bash
+curl -X GET /api/github/authentications/1994cc00-a4d6-11ea-9187-b798bad9d2ac
+```
+
+It returns something like:
+```json
+{
+  "object": "authentication",
+  "id": "1994cc00-a4d6-11ea-9187-b798bad9d2ac",
+  "payload": {
+    "updatedAt": 1591105005515,
+    "accessToken": "7fde*************************",
+    "refreshToken": "non"
+  },
+  "created_at": "2020-06-02T13:36:45.517Z",
+  "updated_at": "2020-06-02T13:36:45.517Z"
+}
 ```
 
 #### Delete an authentication
 
+It returns something like:
 ```bash
-curl -X DELETE /api/github/authentications/
+curl -X DELETE /api/github/authentications/1994cc00-a4d6-11ea-9187-b798bad9d2ac
+```
 
-# Returns:
-#
-# { "message": "Authentication removed" }
-#
+```json
+{ "message": "Authentication removed" }
 ```
