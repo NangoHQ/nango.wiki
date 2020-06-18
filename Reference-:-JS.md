@@ -8,7 +8,7 @@ The JavaScript client for Pizzly can be imported directly in your page:
 <script src="https://cdn.jsdelivr.net/npm/pizzly-js@latest/dist/index.umd.min.js"></script>
 <script>
   // Initialize your code by passing your `publishableKey` and `hostname` as parameters.
-  const pizzly = Pizzly(publishableKey, 'https://...')
+  const pizzly = new Pizzly(publishableKey, 'https://...')
 </script>
 ```
 
