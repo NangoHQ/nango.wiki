@@ -22,7 +22,7 @@ npm install pizzly-js
 const Pizzly = require('pizzly-js')
 
 // Initialize your code by passing your `publishableKey` and `hostname` as parameters.
-  const pizzly = new Pizzly(publishableKey, 'https://...')
+const pizzly = new Pizzly(publishableKey, 'https://...')
 ```
 
 ## Usage
