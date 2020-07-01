@@ -34,7 +34,7 @@ In this example, we will connect ourself to GitHub. But first, you'll need to [c
 2. Use this code to trigger a connect to GitHub:
 
    ```js
-   const pizzly = new Pizzly({ host: 'xx-replace-with-your-pizzly-instance.example.org'})
+   const pizzly = new Pizzly({ host: 'x-replace-with-your-pizzly-instance.example.org'})
    const github = pizzly.integration('github')
 
    github
@@ -59,12 +59,12 @@ In Node.js, assuming that you've successfully [connected to the GitHub API](#con
 
    ```js
    const Pizzly = require('pizzly')
-   const pizzly = new Pizzly({ host: 'xx-replace-with-your-pizzly-instance.example.org'})
+   const pizzly = new Pizzly({ host: 'x-replace-with-your-pizzly-instance.example.org'})
 
    const github = pizzly.integration('github')
    
    github
-     .auth('xx-auth-id') // Replace with a valid authId
+     .auth('x-auth-id') // Replace with a valid authId
      .get('/user')
      .then((response) => console.log(response))
      .catch(console.error)
@@ -75,8 +75,8 @@ In Node.js, assuming that you've successfully [connected to the GitHub API](#con
 Not using Node.js? You can achieve a similar result using cURL:
 
 ```bash
-curl -X GET "https://my-pizzly-instance.example.org/proxy/github/user" \
-  -H "Pizzly-Auth-Id: xx-auth-id"
+curl -X GET "https://x-replace-with-your-pizzly-instance.example.org/proxy/github/user" \
+  -H "Pizzly-Auth-Id: x-auth-id"
 ```
 
 ## Perform a PUT request
@@ -88,7 +88,7 @@ The GitHub API provides an handy endpoint to star a repository for the authentic
 
    ```js
    github
-     .auth('xx-auth-id') // Replace with a valid authId
+     .auth('x-auth-id') // Replace with a valid authId
      .put('/user/starred/bearer/pizzly')
      .then((response) => console.log(response))
      .catch(console.error)
@@ -99,8 +99,8 @@ The GitHub API provides an handy endpoint to star a repository for the authentic
 Again, in cURL, you can achieve the same result:
 
 ```bash
-curl -X PUT "https://my-pizzly-instance.example.org/proxy/github/user/starred/bearer/pizzly" \
-  -H "Pizzly-Auth-Id: xx-auth-id"
+curl -X PUT "https://x-replace-with-your-pizzly-instance.example.org/proxy/github/user/starred/bearer/pizzly" \
+  -H "Pizzly-Auth-Id: x-auth-id"
 ```
 
 <!--
