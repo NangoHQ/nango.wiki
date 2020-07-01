@@ -17,7 +17,7 @@ All examples below use the GitHub API for ease of use. But all concepts are appl
 
 To perform requests to an API and access data from a user (e.g. its profile), you first need to connect to the API. Connecting, in Pizzly, means triggering an OAuth dance where the user authorize your application to perform some requests. 
 
-In this example, we will connect ourself to GitHub. But first, you'll need to [create a GitHub OAuth application](https://developer.github.com/apps/building-oauth-apps/creating-an-oauth-app/). Then configure the GitHub API in your Pizzly instance (for this example, you can use the `user` scope).
+In this example, we will connect ourself to GitHub. But first, you'll need to [create a GitHub OAuth application](https://developer.github.com/apps/building-oauth-apps/creating-an-oauth-app/). Then configure the GitHub API in your Pizzly instance (all examples in this page require the `user` scope).
 
 1. Install the pizzly-js package in your frontend application:
    
