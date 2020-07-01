@@ -34,7 +34,7 @@ In this example, we will connect ourself to GitHub. But first, you'll need to [c
 2. Use this code to trigger a connect to GitHub:
 
    ```js
-   const pizzly = new Pizzly({ host: 'xx-pizzly-instance.example.org'}) // Replace with your Pizzly instance URL
+   const pizzly = new Pizzly({ host: 'xx-replace-with-your-pizzly-instance.example.org'})
    const github = pizzly.integration('github')
 
    github
@@ -55,12 +55,12 @@ In Node.js, assuming that you've successfully [connected to the GitHub API](#con
    npm install pizzly-node
    ```
 
-2. Then use the code below to perform the request:
+2. Then copy/paste the code below in your Node.js app to perform the request:
 
    ```js
    const Pizzly = require('pizzly')
-   const pizzly = new Pizzly({ host: 'xx-pizzly-instance.example.org'}) // Replace with your Pizzly instance URL
-   
+   const pizzly = new Pizzly({ host: 'xx-replace-with-your-pizzly-instance.example.org'})
+
    const github = pizzly.integration('github')
    
    github
