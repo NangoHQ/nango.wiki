@@ -58,7 +58,7 @@ In Node.js, assuming that you've successfully [connected to the GitHub API](#con
 2. Then copy/paste the code below in your Node.js app to perform the request:
 
    ```js
-   const Pizzly = require('pizzly')
+   const Pizzly = require('pizzly-node')
    const pizzly = new Pizzly({ host: 'x-replace-with-your-pizzly-instance.example.org'})
 
    const github = pizzly.integration('github')
