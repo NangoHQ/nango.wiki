@@ -43,7 +43,7 @@ In this example, we will connect ourself to GitHub. But first, you'll need to [c
      .catch((error) => console.error('It failed!', error))
    ```
 
-Running this example in your browser will open a popup that points to the authorization modal of GitHub. From there the user can authorize your application. On success, you retrieve an [`authId`](https://github.com/Bearer/Pizzly/wiki/Reference-:-Auth#the-authid-concept) to perform request to that API.
+Running this example in your browser will open a popup that points to the authorization modal of GitHub. From there the user can authorize your application. On success, you retrieve an [`authId`](https://github.com/Bearer/Pizzly/wiki/Reference-:-Auth#the-authid-concept) to perform requests to that API.
 
 ## Perform a GET request
 
