@@ -34,7 +34,7 @@ In this example, we will connect ourself to GitHub. But first, you'll need to [c
 2. Use this code to trigger a connect to GitHub:
 
    ```js
-   const pizzly = new Pizzly()
+   const pizzly = new Pizzly({ host: 'xx-pizzly-instance.example.org'}) // Replace with your Pizzly instance URL
    const github = pizzly.integration('github')
 
    github
