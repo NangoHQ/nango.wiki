@@ -13,8 +13,8 @@ Welcome to the Pizzly wiki!
 - [Proxy](/Bearer/Pizzly/wiki/Reference-:-Proxy) - the proxy service
 - [Dashboard](/Bearer/Pizzly/wiki/Reference-:-Dashboard) - deep dive on the dashboard
 - [API](/Bearer/Pizzly/wiki/Reference-:-API) - Pizzly's very own API
-- [pizzly-js](https://github.com/Bearer/Pizzly/tree/master/src/clients/javascript) - an official client for frontend use
-- [pizzly-node](https://github.com/Bearer/Pizzly/tree/master/src/clients/node) - an official client for backend use
+- [`pizzly-js`](https://github.com/Bearer/Pizzly/tree/master/src/clients/javascript) - an official client for frontend use
+- [`pizzly-node`](https://github.com/Bearer/Pizzly/tree/master/src/clients/node) - an official client for backend use
 
 # 🤗 Community and Support 
 
