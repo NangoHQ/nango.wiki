@@ -1,20 +1,25 @@
 Welcome to the Pizzly wiki!
 
 
-# Useful Links 🔗
+# ⭐️ Start here 
 
-- [Getting Started Guide](./Getting-started)
-- [Examples](./Examples)
-- [List of supported APIs](./TODO)
+- [Getting Started](./Getting-started) - the official guide
+- [Examples](./Examples) - snippets & showcases
+- [Supported APIs](./Supported-APIs) - the full list
 
-# Clients 🤖 
+# 🔖 API Reference  
 
-- [pizzly-js](https://github.com/Bearer/Pizzly/tree/master/src/clients/javascript) for frontend use
-- [pizzly-node](https://github.com/Bearer/Pizzly/tree/master/src/clients/node) for backend use
+- [Auth]() - the auth manager
+- [Proxy](./TODO) - the proxy service
+- [Dashboard]() - deep dive on the dashboard
+- [API](./API) - Pizzly's very own API
+- [pizzly-js](https://github.com/Bearer/Pizzly/tree/master/src/clients/javascript) - an official client for frontend use
+- [pizzly-node](https://github.com/Bearer/Pizzly/tree/master/src/clients/node) - an official client for backend use
 
-# Community and Support 🤗
+# 🤗 Community and Support 
 
- - [GitHub Issues](/Bearer/Pizzly/issues) – bugs, feature requests
- - [Documentation](./) – instructions and guides
- - [@Bearersh Twitter](https://twitter.com/bearersh) – anything, really
+- [GitHub Issues](/Bearer/Pizzly/issues) – bugs, feature requests
+- [How to contribute](/Bearer/Pizzly#contributing-guide) - and be a great contributor
+- [Code of Conduct](https://www.contributor-covenant.org/version/2/0/code_of_conduct/) - to be respectful 
+- [@Bearersh Twitter](https://twitter.com/bearersh) – anything, really
  <!-- - [Slack Group]() – short questions and discussion-->
