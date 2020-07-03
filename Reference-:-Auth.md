@@ -49,9 +49,13 @@ To take an example, one of the most common OAuth flow (i.e. the authorization co
 With the [Pizzly JS library](/Bearer/Pizzly/tree/master/src/clients/javascript), handling an OAuth dance from A to Z takes a few lines of code:
 
 ```js
-new Pizzly()
-  .connect('github') // Trigger an OAuth-dance with GitHub.
+const pizzly = new Pizzly() // Initialize Pizzly
+const github = pizzly.integration('github') // Target the GitHub Integration
+
+github
+  .connect() // Trigger an OAuth-dance with GitHub.
   .then({ payload } => { console.log(payload) }) // Output the OAuth payload
+  .catch(console.error) // Handle erro
 ```
 
 From a developer's perspective, Pizzly eases the flow by:
@@ -66,8 +70,8 @@ It's important to understand the `authId` concept that Pizzly introduces. When p
 
 ``` js
 // Trigger an OAuth-dance with GitHub.
-new Pizzly()
-  .connect('github')
+github
+  .connect()
   .then({ payload, authId } => { console.log(payload, authId) })	
 ```
 
@@ -77,8 +81,7 @@ In the proxy mode, a developer performs authenticated requests to an API in a fe
 
 ```js
 // Perform an authenticated GET request to GitHub
-new Pizzly()
-  .integration('github')
+github
   .auth('xxxxxx-xxxxx-xxxxx-xxxxx')
   .get('/user')
   .then(console.log) // Handle the response	
