@@ -189,7 +189,7 @@ There are two main benefits of using Pizzly as a proxy:
 
 ## What's next?
 
-* [Use Pizzly on a JAM stack](TODO)
+* [See more examples](/Bearer/Pizzly/wiki/Examples)
 * [Install Pizzly on the cloud](TODO)
 * [Secure your instance](/Bearer/Pizzly/wiki/Secure-your-instance)
 * [Learn more about Pizzly's API](/Bearer/Pizzly/wiki/Reference-:-API)
