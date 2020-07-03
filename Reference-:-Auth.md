@@ -35,9 +35,7 @@ Pizzly acts as an OAuth manager that focus on the developer in three ways:
 2. Second, it already works with OAuth 1.0, 1.a, OAuth 2.0 and most common grant types.
 3. Third, it's completely transparent for the end-user and adds no change to the UX. 
 
-
-
-To take an example, one of the most common OAuth flow (i.e. the authorization code grant type) works in a simplified way as follow:
+To take an example, one of the most common OAuth flow (i.e. the authorization code grant type) works - in a simplified way - as follow:
 
 * the developer starts the OAuth-dance;
 * the user grants access;
@@ -77,14 +75,16 @@ github
 
 The `authId` acts an identifier masking the OAuth payload. It's a reference to both the `access_token` and the `refresh_token`. In fact, Pizzly provides an endpoint to receive the OAuth payload of an `authId`. But where the `authId` is really powerful is when using Pizzly's proxy mode. 
 
-In the proxy mode, a developer performs authenticated requests to an API in a few lines of code:
+## `authId` + proxy mode
+
+The concept of `authId` is extremely useful when using Pizzly in its proxy mode. To perfom authenticated requests to an API, without Pizzly, you would need to handle the OAuth-flow, determine the `baseURL` and the endpoint to use and pass parameters alongside an `access_token`. Pizzly ease that process with a few lines of code:
 
 ```js
 // Perform an authenticated GET request to GitHub
-github
-  .auth('xxxxxx-xxxxx-xxxxx-xxxxx')
+const response = await pizzly
+  .integration('github')
+  .auth('replace-with-a-valid-auth-id')
   .get('/user')
-  .then(console.log) // Handle the response	
 ```
 
-What's even better is that by using the `authId` Pizzly handles the token refreshness. While most OAuth tokens need to be refreshed, and therefore will change, the `authId` is stable and unique. To say it differently, an `authId` represents an identity that will have many tokens overtime.
+What's even better here, is that by using the `authId` Pizzly will handle the token refreshness. While most OAuth tokens need to be refreshed, and therefore will change, the `authId` is stable and unique. To say it differently, an `authId` represents an identity that will have many tokens overtime.
