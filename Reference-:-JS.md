@@ -7,8 +7,8 @@ The JavaScript client for Pizzly can be imported directly in your page:
 ```html
 <script src="https://cdn.jsdelivr.net/npm/pizzly-js@latest/dist/index.umd.min.js"></script>
 <script>
-  // Initialize your code by passing your `publishableKey` and `hostname` as parameters.
-  const pizzly = new Pizzly(publishableKey, 'https://...')
+  // Initialize Pizzly
+  const pizzly = new Pizzly()
 </script>
 ```
 
@@ -21,8 +21,8 @@ npm install pizzly-js
 ```javascript
 const Pizzly = require('pizzly-js')
 
-// Initialize your code by passing your `publishableKey` and `hostname` as parameters.
-const pizzly = new Pizzly(publishableKey, 'https://...')
+// Initialize Pizzly
+const pizzly = new Pizzly()
 ```
 
 ## Usage
@@ -36,15 +36,10 @@ The `connect` method lets you trigger an OAuth-dance. On success, it returns the
 
 ```js
 pizzly
-  .connect('github')
-  .then(({ authId }) => {
-    // The authentication was successful
-    console.log(`Auth ID is: ${authId}`)
-  })
-  .catch(error => {
-    // The authentication failed
-    console.error(error)
-  })
+  .integration('github')
+  .connect() // Connect to GitHub
+  .then(({ authId }) => console.log(authId) ) // The authentication was successful
+  .catch(error => console.error(error) ) // The authentication failed
 ```
 
 When a user connects to an API, Pizzly generates an `authId` that acts as a unique identifier of the authentication process. Using this `authId`, you can retrieve at a later time the OAuth payload.
@@ -54,31 +49,32 @@ When a user connects to an API, Pizzly generates an `authId` that acts as a uniq
 Once a user is connected, you can query the API by providing the `authId`.
 
 ```javascript
-const github = pizzly.integration('github')
-
-github
-  .auth(authId)
-  .get('/repos')
-  .then(data => {
-    console.log(data)
-  })
-  .catch(console.error)
+const response = await pizzly
+  .integration('github') // Use the GitHub integration
+  .auth(authId) // Provide the authId to use
+  .get('/repos') // GET the "/repos" endpoint
 ```
 
 Here's an example with extra arguments:
 
 ```javascript
-github
+const response = await pizzly
+  .integration('github')
   .auth(authId)
-  .post('/', { headers: {}, query: {}, body: {} })
-  .then(data => {
-    console.log(data)
-  })
-  .catch(console.error)
+  .post('/', { headers: {}, query: {}, body: "" })
 ```
 
 Most common HTTP methods are supported out-of-the-box, including `.get()`, `.post()`, `.put()` and `.delete()`.
 
+### Initialize with extra params
+
+You can provide extra params when initializing Pizzly, to define your instance's `host` and/or your `publishableKey`.
+
+```js
+const pizzly = new Pizzly({ host: "my-pizzly-instance.example.org", publishableKey: "..." })
+```
+
+If you don't provide extra params, the host will be infered from the `window.location` and no `publishableKey` will be used. To learn more about the publishable, look at the guide on [securing your instance](/Bearer/Pizzly/wiki/Secure-your-instance).
 
 ### Other usages
 
@@ -107,10 +103,7 @@ const Pizzly = (publishableKey, options) => {
    * @params integration <string> - The integration name (e.g. "github")
    * @params options <object>
    * - authId <string> - The authentication ID
-   * - configId <string> - The configuration ID
    * - setupId <string> - Alias of the configuration ID (for legacy)
-   *
-   * @returns TODO
    */
 
   connect: (integration: string[, options]) => {},
@@ -139,6 +132,12 @@ const Pizzly = (publishableKey, options) => {
 
     auth: (authId) => {},
 
+    /**
+     * Alias to the OAuth authentication handler
+     */
+    
+    connect: () => {},
+    
     /**
      * Make a proxy request to the API (requests pass through the /proxy/ endpoint)
      *
