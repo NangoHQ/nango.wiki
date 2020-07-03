@@ -3,9 +3,10 @@ Welcome to the Pizzly wiki!
 
 # ⭐️ Start here 
 
-- [Getting Started](./Getting-started) - the official guide
-- [Examples](./Examples) - snippets & showcases
-- [Supported APIs](./Supported-APIs) - the full list
+- [Getting Started](/Bearer/Pizzly/wiki/Getting-started) - the official guide
+- [Examples](/Bearer/Pizzly/wiki/Examples) - snippets & showcases
+- [Secure your instance](/Bearer/Pizzly/wiki/Secure-your-instance) - highly recommended
+- [Supported APIs](/Bearer/Pizzly/wiki/Supported-APIs) - the full list
 
 # 🔖 API Reference  
 
