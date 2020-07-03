@@ -88,3 +88,53 @@ const response = await pizzly
 ```
 
 What's even better here, is that by using the `authId` Pizzly will handle the token refreshness. While most OAuth tokens need to be refreshed, and therefore will change, the `authId` is stable and unique. To say it differently, an `authId` represents an identity that will have many tokens overtime.
+
+## How to configure a new integration?
+
+To make sure Pizzly works well and can help your engineering team, you need to configure your integration with Pizzly. Let's see what steps are required for [any single of the supported APIs](/Bearer/Pizzly/wiki/Supported-APIs).
+
+### Create an OAuth application
+
+On the API developer's website, you'll first need to create an application. Some API call it an "OAuth application" which is more precise, but it's the same. Here are a few links on where to create an OAuth application:
+
+* For GitHub, [open your developer settings](https://github.com/settings/developers)
+* For Google APIs, head to the [Google Cloud Console](console.cloud.google.com/) > API > Credentials
+* For Slack, [open your apps in the Slack API](https://api.slack.com/apps)
+
+_Websites change and a link might be broken. Feel free to edit the page if you spot something wrong._
+
+### Register your callback URL
+
+OAuth require a callback URL to process the authorization flow from A to Z. The callback URL is where the API provider will redirect a user when it has granted access (or not) to your application. As Pizzly is self-hosted, your instance of Pizzly has a different callback URL from another developer.
+
+To know you very own callback URL, follow these steps:
+
+1. Open your Pizzly Dashboard;
+2. Select an API (for example the GitHub API);
+3. Click on the "New configuration" button;
+4. In the form, you should see something like this:
+   
+   ```
+   Tip: If needed, here's the callback URL to use:
+
+   https://my-pizzly-instance.example.org/auth/callback
+   ``` 
+   
+   That's your callback URL!
+
+Most APIs will require that you register your callback URL alongside creating an OAuth application.
+
+### Save your configuration into Pizzly
+
+Now that you have created an OAuth application and registered your callback URL, the API will generate custom credentials to your app. 
+
+* For an OAuth 2.0 based API, the credentials are called **Client ID** and **Client Secret**
+* For an OAuth 1.0 and 1.a based API, these credentials are called **Consumer Key** and **Consumer Secret**
+
+You need to save these credentials on your Pizzly instance, by following these steps:
+
+1. Open your Pizzly Dashboard;
+2. Select an API (for example the GitHub API);
+3. Click on the "New configuration" button;
+4. In the form, copy/paste the credentials where asked;
+5. Last but not least, be sure to provide a scope depending on your usage of the API.
