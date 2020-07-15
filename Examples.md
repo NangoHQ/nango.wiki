@@ -7,7 +7,7 @@ All examples below use the GitHub API for ease of use. But all concepts are appl
 - [Connect to an API](#connect-to-an-api)
 - [Perform a GET request](#perform-a-get-request) to retrieve your GitHub profile
 - [Perform a PUT request](#perform-a-put-request) to star the Pizzly repository
-- [Live demos](#live-demos)
+- [Live demos](#live-demos) (community-made)
 <!--
 - [Make an API request with extra params](#make-an-api-request-with-extra-params)
 - [Retrieve the OAuth Payload](#retrieve-the-oauth-payload-frontend) _from your frontend_
