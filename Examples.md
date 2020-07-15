@@ -109,7 +109,7 @@ curl -X PUT "https://x-replace-with-your-pizzly-instance.example.org/proxy/githu
 Below is a list of projects or live demos made the Pizzly community 🐻 :
 
 * [Fetch your Reddit profile](https://codesandbox.io/s/pizzly-reddit-react-demo-qzu3e?file=/src/App.js)
-* [Push data to Google Sheet](https://community.bearer.sh/pushtogsheet/)
+* [Save a table to Google Sheet](https://codepen.io/frenchcooc/pen/MWKbQqj)
 
 Have something you're proud of? Feel free to update the list.
 
