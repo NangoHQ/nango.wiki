@@ -7,6 +7,7 @@ All examples below use the GitHub API for ease of use. But all concepts are appl
 - [Connect to an API](#connect-to-an-api)
 - [Perform a GET request](#perform-a-get-request) to retrieve your GitHub profile
 - [Perform a PUT request](#perform-a-put-request) to star the Pizzly repository
+- [Live demos](#live-demos)
 <!--
 - [Make an API request with extra params](#make-an-api-request-with-extra-params)
 - [Retrieve the OAuth Payload](#retrieve-the-oauth-payload-frontend) _from your frontend_
@@ -102,6 +103,15 @@ Again, in cURL, you can achieve the same result:
 curl -X PUT "https://x-replace-with-your-pizzly-instance.example.org/proxy/github/user/starred/bearer/pizzly" \
   -H "Pizzly-Auth-Id: x-auth-id"
 ```
+
+## Live demos
+
+Below is a list of projects or live demos made the Pizzly community 🐻 :
+
+* [Fetch your Reddit profile](https://codesandbox.io/s/pizzly-reddit-react-demo-qzu3e?file=/src/App.js)
+* [Push data to Google Sheet](https://community.bearer.sh/pushtogsheet/)
+
+Have something you're proud of? Feel free to update the list.
 
 <!--
 ## Perform a request with extra params
