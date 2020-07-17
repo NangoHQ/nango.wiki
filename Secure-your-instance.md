@@ -69,38 +69,35 @@ If you have SSH access to your server, you can use a configuration file.
 
 2. In that file, heads to the "Secure" section. It should look something similar to this:
 
-```bash
-#
-# Secure your instance
-#
-# 1. Secure access to the dashboard
-#
-export DASHBOARD_USER=""
-export DASHBOARD_PASSWORD=""
-#
-# 2. Secure requests to the API
-#
-export SECRET_KEY=""
-export PUBLISHABLE_KEY=""
-```
+   ```bash
+   #
+   # Secure your instance
+   #
+   # 1. Secure access to the dashboard
+   #
+   export DASHBOARD_USER=""
+   export DASHBOARD_PASSWORD=""
+   #
+   # 2. Secure requests to the API
+   #
+   export SECRET_KEY=""
+   export PUBLISHABLE_KEY=""
+   ```
 
 3. Update each environment variables with new values. Make sure to generate unguessable keys. A password manager can help a lot here.
 4. Accept the changes with: 
 
-```bash
-direnv allow
-```
+   ```bash
+   direnv allow
+   ```
 
 5. Restart your server for the changes to take effect. Locally, you will have to enter:
 
-```bash
-yarn build && yarn start
-```
+   ```bash
+   yarn build && yarn start
+   ```
 
 6. Redeploy your instance
-
-
-
 
 
 ## Extra options
@@ -115,9 +112,9 @@ To enable Bearer, follow these steps:
 2. Retrieve your secret key [here](https://app.bearer.sh/settings/key).
 3. Update the following environment variable:
 
-```bash
-BEARER_SECRET_KEY="..."
-```
+   ```bash
+   BEARER_SECRET_KEY="..."
+   ```
 
 4. Restart or redeploy your instance. On most PaaS (e.g. Heroku), the instance is automatically restarted when you update an environment variables.
 
@@ -136,15 +133,11 @@ Still, if you aren't feeling safe to accept frontend requests, you can easily re
 1. Go to your host configuration settings or open your configuration file (`.envrc`) config file
 2. Set the following environment variable to "TRUE":
 
-```bash
-PROXY_USES_SECRET_KEY_ONLY=TRUE
-```
+   ```bash
+   PROXY_USES_SECRET_KEY_ONLY=TRUE
+   ```
 
 3. Restart or redeploy your instance. On most PaaS (e.g. Heroku), the instance is automatically restarted when you update an environment variables.
-
-
-
-
 
 ## What's next?
 
