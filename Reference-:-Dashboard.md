@@ -11,8 +11,8 @@ The next few screenshots shows other part of the dashboard:
 ![API Overview in Pizzly](https://user-images.githubusercontent.com/3255133/91728455-641c6300-eba3-11ea-9fc6-6ba9c2829ba5.png)
 
 # Configure a new API
-![Configure a new API in Pizzly](https://user-images.githubusercontent.com/3255133/91728450-62529f80-eba3-11ea-8829-0b6fa8bd3262.png)
+![Configure a new API in Pizzly](https://user-images.githubusercontent.com/3255133/91728982-2835cd80-eba4-11ea-926f-013360715be6.png)
 
 # API Request
-![API Request in Pizzly](https://user-images.githubusercontent.com/3255133/91728452-62eb3600-eba3-11ea-9ee7-ff695d2dbd12.png)
+![API Request in Pizzly](https://user-images.githubusercontent.com/3255133/91728968-24a24680-eba4-11ea-9e3b-9b3eaa07500c.png)
 
