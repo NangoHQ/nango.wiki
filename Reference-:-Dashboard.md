@@ -8,7 +8,7 @@ The next few screenshots shows other part of the dashboard:
 ![APIs list](https://user-images.githubusercontent.com/3255133/91728458-64b4f980-eba3-11ea-96fe-22d3ac6aae89.png)
 
 # API Overview
-![API Overview in Pizzly](https://user-images.githubusercontent.com/3255133/91728455-641c6300-eba3-11ea-9fc6-6ba9c2829ba5.png)
+![API Overview in Pizzly](https://user-images.githubusercontent.com/3255133/91729255-911d4580-eba4-11ea-9029-69723e8f2d2d.png)
 
 # Configure a new API
 ![Configure a new API in Pizzly](https://user-images.githubusercontent.com/3255133/91728982-2835cd80-eba4-11ea-926f-013360715be6.png)
