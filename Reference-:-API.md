@@ -11,6 +11,7 @@ The main endpoints are:
 * `/api/:integration/configurations/:setupId` - To request a specific configuration
 * `/api/:integration/authentications` - To retrieve a list of authentications for that integration
 * `/api/:integration/authentications/:authId` - To request a specific authentication
+* `/api/:integration/authentications/:authId/refresh` - To refresh a specific authentication
 
 While most actions are available through the dashboard, there are two common use cases wit Pizzly's API:
 
@@ -197,10 +198,36 @@ It returns something like:
   "payload": {
     "updatedAt": 1591105005515,
     "accessToken": "7fde*************************",
-    "refreshToken": "non"
+    "refreshToken": "789b*************************"
   },
   "created_at": "2020-06-02T13:36:45.517Z",
   "updated_at": "2020-06-02T13:36:45.517Z"
+}
+```
+
+#### Refresh an authentication
+
+To refresh an access token, perform a `POST` request as follows:
+
+```bash
+curl -X GET /api/github/authentications/1994cc00-a4d6-11ea-9187-b798bad9d2ac/refresh
+```
+
+It returns something like:
+```json
+{
+  "message": "Authentication refreshed", 
+  "authentication": {
+    "object": "authentication",
+    "id": "1994cc00-a4d6-11ea-9187-b798bad9d2ac",
+    "payload": {
+      "updatedAt": 1591105005515,
+      "accessToken": "afCe*************************",
+      "refreshToken": "897a*************************"
+    },
+    "created_at": "2020-06-02T13:36:45.517Z",
+    "updated_at": "2020-06-02T15:36:45.517Z"
+  }
 }
 ```
 
