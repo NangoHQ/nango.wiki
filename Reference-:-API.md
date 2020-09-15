@@ -210,7 +210,7 @@ It returns something like:
 To refresh an access token, perform a `POST` request as follows:
 
 ```bash
-curl -X GET /api/github/authentications/1994cc00-a4d6-11ea-9187-b798bad9d2ac/refresh
+curl -X POST /api/github/authentications/1994cc00-a4d6-11ea-9187-b798bad9d2ac/refresh
 ```
 
 It returns something like:
