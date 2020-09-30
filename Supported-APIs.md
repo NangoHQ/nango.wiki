@@ -47,6 +47,7 @@ Each item corresponds to a `.json` configuration file located within the `/integ
 | Shopify | [Configuration file](/Bearer/Pizzly/tree/master/integrations/shopify.json) |
 | Slack | [Configuration file](/Bearer/Pizzly/tree/master/integrations/slack.json) |
 | Snov.io | [Configuration file](/Bearer/Pizzly/tree/master/integrations/snov.json) |
+| Spotify | [Official website](https://www.spotify.com) - [Documentation](https://developer.spotify.com/) - [Configuration file](/Bearer/Pizzly/tree/master/integrations/spotify.json) |
 | Survey Monkey | [Configuration file](/Bearer/Pizzly/tree/master/integrations/survey-monkey.json) |
 | Todoist | [Configuration file](/Bearer/Pizzly/tree/master/integrations/todoist.json) |
 | Trello | [Configuration file](/Bearer/Pizzly/tree/master/integrations/trello.json) |
