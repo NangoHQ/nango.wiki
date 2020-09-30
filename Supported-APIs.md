@@ -68,4 +68,4 @@ Each item corresponds to a `.json` configuration file located within the `/integ
 
 Note that the list above is not exhaustive. Any APIs using OAuth2.0 and/or OAuth1 as the authentication method is compatible with Pizzly. 
 
-If the API you are looking for is not listed here, [learn how to create your own integration configuration file](./TODO).
+If the API you are looking for is not listed here, [learn how to create your own integration configuration file](./Reference-:-Integrations#adding-a-new-integration).
