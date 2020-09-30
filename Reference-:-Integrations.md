@@ -56,7 +56,7 @@ Each JSON file has four top-level keys: `name`, `image`, `auth`, and `request`.
   // Image URL for API logo (optional)
   "image": "https://path.to.image.url.jpg"
 
-  // Provides the authentication parameters
+  // All authorization-related settings
   "auth": {}
 
   // Defines how to perform API requests
