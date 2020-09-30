@@ -42,7 +42,7 @@ Each API has a configuration JSON file associated with it. The file is located w
 | Reddit | [reddit.json](https://github.com/Bearer/Pizzly/blob/master/integrations/reddit.json) | OAuth 2.0 |
 | Twitter | [twitter.json](https://github.com/Bearer/Pizzly/blob/master/integrations/twitter.json) | OAuth 1.0a |
 
-In case the API name has several words, use an hyphen between each word (e.g [google-calendar.json](https://github.com/Bearer/Pizzly/blob/master/integrations/google-calendar.json))
+In case the API name has several words, use an hyphen between each word (e.g [google-calendar.json](https://github.com/Bearer/Pizzly/blob/master/integrations/google-calendar.json)).
 
 ### The integration structure
 
