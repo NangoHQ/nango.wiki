@@ -10,6 +10,7 @@ Each item corresponds to a `.json` configuration file located within the `/integ
 | Basecamp | [Configuration file](/Bearer/Pizzly/tree/master/integrations/basecamp.json) |
 | BitBucket | [Configuration file](/Bearer/Pizzly/tree/master/integrations/bitbucket.json) |
 | Cronofy | [Configuration file](/Bearer/Pizzly/tree/master/integrations/cronofy.json) |
+| Discord | [Official website](https://discord.com/) - [Documentation](https://discord.com/developers/docs/intro) - [Configuration file](/Bearer/Pizzly/tree/master/integrations/discord.json) |
 | Docusign | [Configuration file](/Bearer/Pizzly/tree/master/integrations/docusign.json) |
 | Dropbox | [Configuration file](/Bearer/Pizzly/tree/master/integrations/dropbox.json) |
 | Eventbrite | [Configuration file](/Bearer/Pizzly/tree/master/integrations/eventbrite.json) |
