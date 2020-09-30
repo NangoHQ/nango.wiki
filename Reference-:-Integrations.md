@@ -124,32 +124,25 @@ The final part of the config file is the `request` key. It takes the `baseURL`, 
 {
   "name": "API Name",
   "image": "https://path.to.image.url.jpg",
-  "auth": {
-    "authorizationURL": "https://example.api/oauth",
-    "tokenURL": "https://example.api/oauth/token",
-    "authType": "OAUTH2",
-    "tokenParams": {
-      "grant_type": "authorization_code"
-    },
-    "authorizationParams": {
-      "response_type": "code"
-    }
-  },
+  "auth": {},
   "request": {
+    // The API base URL
     "baseURL": "https://api.example.com/",
+
+    // Extra headers that will be passed with each request
     "headers": {
       "Accept": "application/json",
       "Authorization": "Bearer ${auth.accessToken}",
       "User-Agent": "Pizzly"
     },
+
+    // Extra parameters that will be passed in the body of each API call
     "params": {
       "example": "value"
     }
   }
 }
 ```
-
-In the above example, `${auth.accessToken}` is used to pass the access token received during the auth flow back to the API with each request your application makes.
 
 ## Interpolations
 
