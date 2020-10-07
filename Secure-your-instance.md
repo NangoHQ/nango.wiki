@@ -102,7 +102,7 @@ If you have SSH access to your server, you can use a configuration file.
 
 ## Extra options
 
-### Monitor your instance with Bearer.sh
+### Enable Bearer
 
 Bearer.sh provides an agent that can monitor and shield your Pizzly instance from API failures. For example, the agent will automatically retry a request that fails due to a network issue. You can create your own rules and be alerted when something goes wrong by email and more.
 
