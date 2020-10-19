@@ -146,9 +146,9 @@ The final part of the config file is the `request` key. It takes the `baseURL`, 
 
 ## Interpolations
 
-Some APIs require extra information than Pizzly supports per se. To support this APIs, the configuration file can use extra variable interpolations. 
+Some APIs require extra information than Pizzly supports per se. To support this APIs, the configuration file can use extra variable interpolations.
 
-You might have notice the `${auth.accessToken}` which is used in all integration's configurations. The other available interpolation object is the `${headers.[...]}`. 
+You might have notice the `${auth.accessToken}` which is used in all integration's configurations. Others available interpolation objects are the `${headers.[...]}` and `${connectParams.[...]}`.
 
 This can be used for APIs that require more information than Pizzly currently supports. For example, an API that requires a custom base URL can be accessed by passing a header with each API call. Pizzly's proxy will make sure to replace the variable from the configuration with the value provided in the header, e.g. : `"baseURL":"https://${headers.api_account_name}.example.com"`
 
