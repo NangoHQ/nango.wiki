@@ -22,38 +22,40 @@ This tutorial is intended for those interested in consuming OAuth based APIs, su
 
 1. Download the [Pizzly source code](https://github.com/Bearer/Pizzly):
 
-```bash
-git clone https://github.com/Bearer/Pizzly
-```
+   ```bash
+   git clone https://github.com/Bearer/Pizzly
+   ```
 
 2. Change to the directory:
 
-```bash
-cd pizzly
-```
+   ```bash
+   cd pizzly
+   ```
 
 3. Install dependencies for the project (you can also use `npm`):
 
-```bash
-yarn install
-```
+   ```bash
+   yarn install
+   ```
 
-4. Setup the database
+4. Setup the database. Pizzly uses PostgreSQL. If you don't have it yet, you will need to [install it first](https://www.postgresql.org/docs/9.3/tutorial-install.html).
 
-```bash
-yarn db:setup
-```
+   ```bash
+   yarn db:setup
+   ```
+   
+   *Tip: Pizzly uses the default PostgreSQL's user (`username=postgresql` and `password=` <empty string>). If you are using another user or password, copy the `.envrc.example` file to `.envrc` and update the following environment variables `DB_PASSWORD` and `DB_USER`.*
 
 5. Start the local server:
-```bash
-yarn start
-```
+   ```bash
+   yarn start
+   ```
 
 6. View app in your browser by opening:
 
-```
-http://localhost:8080/
-```
+   ```
+   http://localhost:8080/
+   ```
 
 
 
@@ -62,15 +64,15 @@ http://localhost:8080/
 1. On GitHub, [create an OAuth application](https://github.com/settings/applications/new).
 2. Make sure to register the following URL as the **Authorization callback URL**:
 
-```
-http://localhost:8080/auth/callback
-```
+   ```
+   http://localhost:8080/auth/callback
+   ```
 
 3. Open Pizzly dashboard and select the GitHub API, or access it directly through the following URL:
 
-```
-http://localhost:8080/dashboard/github
-```
+   ```
+   http://localhost:8080/dashboard/github
+   ```
 
 4. Click on "New Configuration" and input the following information:
    1. Use the "Client ID" / "Client Secret" provided by GitHub when creating an OAuth Application. 
@@ -79,13 +81,11 @@ http://localhost:8080/dashboard/github
 
 5. Click the "Connect to GitHub" button, or open the following page in your browser and click on "Connect to GitHub":
 
-```
-http://localhost:8080/dashboard/github/authentications/connect
-```
+   ```
+   http://localhost:8080/dashboard/github/authentications/connect
+   ```
 
 *Tip: when you want to connect your users to an API, you don't need to repeat all these steps. Only the last one, "Connect to GitHub", is required. To learn more on how to connect users on your application, read the [Pizzly's connect guide](https://github.com/Bearer/Pizzly/wiki/TODO).*
-
-
 
 ## Retrieve your GitHub `accessToken`
 
