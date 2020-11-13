@@ -30,7 +30,7 @@ There are dozens of APIs pre-configured with Pizzly ([full list here](https://gi
 
 ## Adding a new integration
 
-To add a new integration, whether for your own project or to publicly share the configuration with the community, follow this guide.
+Adding a new integration to Pizzly involves two parts: Creating the integration JSON config file, and importing the new config into the integrations manifest at `/integrations/index.ts`.
 
 ### The integration JSON file
 
@@ -151,6 +151,11 @@ Some APIs require extra information than Pizzly supports per se. To support this
 You might have notice the `${auth.accessToken}` which is used in all integration's configurations. Others available interpolation objects are the `${headers.[...]}` and `${connectParams.[...]}`.
 
 This can be used for APIs that require more information than Pizzly currently supports. For example, an API that requires a custom base URL can be accessed by passing a header with each API call. Pizzly's proxy will make sure to replace the variable from the configuration with the value provided in the header, e.g. : `"baseURL":"https://${headers.api_account_name}.example.com"`
+
+
+## Add the integration to the `index.ts` file in `/integrations`
+
+The `index.ts` file in the integrations folder imports all integrations when the Pizzly server starts. To begin testing and using your new integration, add an import statement to `index.ts`.
 
 ## Testing your configuration
 
